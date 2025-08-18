@@ -85,6 +85,14 @@ def getGAName(district, chamber, peopledf):
     results = peopledf.loc[(peopledf['district'] == int(district)) & (peopledf['chamber'] == chamber), ['name', 'party']].iloc[-1]
     return results['name'], results['party']
 
+def getGAByPeopleId(peopleId, peopledf):
+    results = peopledf.loc[(peopledf['people_id'] == int(peopleId)), ['name', 'party']].iloc[-1]
+    if results:
+        person = results.to_dict()
+    else:
+        person = {}
+    return person
+
 def getData(reportType='flat'):
 
     stations = requests.get('https://services3.arcgis.com/6LvtIYUSMXW8Tb6o/ArcGIS/rest/services/metra_stations_2018/FeatureServer/0/query?where=1%3D1&objectIds=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&resultType=none&distance=0.0&units=esriSRUnit_Meter&relationParam=&returnGeodetic=false&outFields=*&returnGeometry=true&featureEncoding=esriDefault&multipatchOption=xyFootprint&maxAllowableOffset=&geometryPrecision=&outSR=&defaultSR=&datumTransformation=&applyVCSProjection=false&returnIdsOnly=false&returnUniqueIdsOnly=false&returnCountOnly=false&returnExtentOnly=false&returnQueryGeometry=false&returnDistinctValues=false&cacheHint=false&collation=&orderByFields=&groupByFieldsForStatistics=&outStatistics=&having=&resultOffset=&resultRecordCount=&returnZ=false&returnM=false&returnTrueCurves=false&returnExceededLimitFeatures=true&quantizationParameters=&sqlFormat=none&f=pgeojson&token=')
@@ -131,7 +139,6 @@ def getData(reportType='flat'):
         df['Adjacent House Districts'] = df['Adjacent House Districts'].apply(lambda x: ', '.join(x))
         df['Adjacent Senate Districts'] = df['Adjacent Senate Districts'].apply(lambda x: ', '.join(x))
     elif reportType == 'expanded':
-        GA = []
         for feature in stations.json()['features']:
             test_point = Point(feature['geometry']['coordinates'])
             houseNum = checkDistrict(test_point, house, 'NAME') #District_N
@@ -164,8 +171,39 @@ def getData(reportType='flat'):
                 name, party = getGAName(adjNum, 'Senate', peopledf)
                 data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Municipality": feature['properties']['MUNI'], 'Chamber': 'Senate', 'District': adjNum, 'Member': name, 'Party': party, 'RepresentsStation': representsStation})
         df = pandas.json_normalize(data)
+    elif reportType == 'posteringRoute':
+        votes = requests.get("https://api.legiscan.com/?key=c22aae17ed2f079c350eec94b2488c0a&op=getRollCall&id=1582793").json()['roll_call']['votes']
+        #TODO: Integrate 'getGAByPeopleId' into process to get the number of non-Yes votes in the Senate
+        for feature in stations.json()['features']:
+            test_point = Point(feature['geometry']['coordinates'])
+            houseNum = checkDistrict(test_point, house, 'NAME') #District_N
+            senateNum = checkDistrict(test_point, senate, 'NAME')   #Dist_Num
+            adjHouse = []
+            adjSenate = []
+            if feature['properties']['MUNI']:
+                if "," in feature['properties']['MUNI']:
+                    for muni in feature['properties']['MUNI'].split(','):
+                        if "Chicago" not in muni:
+                            townPoly = getTownPoly(towns, muni.strip())
+                            adjHouse = [*adjHouse, *getDistrictsByTown(townPoly, house, 'NAME')]
+                            adjSenate = [*adjSenate, *getDistrictsByTown(townPoly, senate, 'NAME')]
+                            # adjHouse.append(getDistrictsByTown(townPoly, house, 'NAME'))
+                            # adjSenate.append(getDistrictsByTown(townPoly, senate, 'NAME'))
+                elif 'Chicago' not in feature['properties']['MUNI']:
+                    townPoly = getTownPoly(towns, feature['properties']['MUNI'])
+                    adjHouse = getDistrictsByTown(townPoly, house, 'NAME')
+                    adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
+                if houseNum in adjHouse: adjHouse.remove(houseNum)
+                if senateNum in adjSenate: adjSenate.remove(senateNum)
+            if feature['properties']['ADDRESS'] is not None:
+                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "/n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentElecteds": len(adjHouse) + len(adjSenate), "HouseRep": houseNum, "SenateRep": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
+            # print(feature['properties']['LINE'], feature['properties']['STANAME'], feature['properties']['MUNI'], houseNum, senateNum, adjHouse, adjSenate)
 
-    df.to_csv('output.csv', index=False)
+        df = pandas.json_normalize(data)
+        df['Adjacent House Districts'] = df['Adjacent House Districts'].apply(lambda x: ', '.join(x))
+        df['Adjacent Senate Districts'] = df['Adjacent Senate Districts'].apply(lambda x: ', '.join(x))
+
+    df.to_csv(f'{reportType}.csv', index=False)
 
 
 def main(kmlPath):
