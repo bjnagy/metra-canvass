@@ -7,6 +7,8 @@ import os
 from shapely import Point, Polygon, from_geojson
 import requests
 import pandas
+from simplekml import Kml, Color
+import matplotlib
 
 def checkPolygon():
 
@@ -86,12 +88,20 @@ def getGAName(district, chamber, peopledf):
     return results['name'], results['party']
 
 def getGAByPeopleId(peopleId, peopledf):
-    results = peopledf.loc[(peopledf['people_id'] == int(peopleId)), ['name', 'party']].iloc[-1]
+    #not used - ideally should be used for refactor to eliminate getGAName
+    results = peopledf.loc[(peopledf['people_id'] == int(peopleId))].iloc[-1]
     if results:
         person = results.to_dict()
     else:
         person = {}
     return person
+
+def getVoteTally(electeds, peopleVotesDf, voteTypes):
+    #print(peopledf, votesdf)
+    #peopleVotes = peopledf.join(votesdf, on='people_id', rsuffix='_right')
+    results = peopleVotesDf.loc[(peopleVotesDf['vote_text'].isin(voteTypes)) & (peopleVotesDf['district'].isin(electeds))]
+    #print(results)
+    return len(results)
 
 def getData(reportType='flat'):
 
@@ -173,13 +183,17 @@ def getData(reportType='flat'):
         df = pandas.json_normalize(data)
     elif reportType == 'posteringRoute':
         votes = requests.get("https://api.legiscan.com/?key=c22aae17ed2f079c350eec94b2488c0a&op=getRollCall&id=1582793").json()['roll_call']['votes']
-        #TODO: Integrate 'getGAByPeopleId' into process to get the number of non-Yes votes in the Senate
+        votesdf = pandas.json_normalize(votes)
+        peopleVotesDf = pandas.merge(peopledf, votesdf,how='left', on='people_id')
+        peopleVotesDf = peopleVotesDf.loc[(peopleVotesDf['chamber'] == 'Senate')]
         for feature in stations.json()['features']:
             test_point = Point(feature['geometry']['coordinates'])
             houseNum = checkDistrict(test_point, house, 'NAME') #District_N
             senateNum = checkDistrict(test_point, senate, 'NAME')   #Dist_Num
             adjHouse = []
             adjSenate = []
+            totalAdjacentElecteds = 0
+            nonYesSenateVoteTally = 0
             if feature['properties']['MUNI']:
                 if "," in feature['properties']['MUNI']:
                     for muni in feature['properties']['MUNI'].split(','):
@@ -193,10 +207,15 @@ def getData(reportType='flat'):
                     townPoly = getTownPoly(towns, feature['properties']['MUNI'])
                     adjHouse = getDistrictsByTown(townPoly, house, 'NAME')
                     adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
-                if houseNum in adjHouse: adjHouse.remove(houseNum)
-                if senateNum in adjSenate: adjSenate.remove(senateNum)
+                if not houseNum in adjHouse and houseNum != 0: adjHouse.append(houseNum)
+                if not senateNum in adjSenate and senateNum != 0: adjSenate.append(senateNum)
+                totalAdjacentElecteds = len(adjHouse) + len(adjSenate)
+                nonYesSenateVoteTally = getVoteTally([int(item) for item in adjSenate if not item is None], peopleVotesDf, ['Nay', 'NV'])
+                adjHouse.remove(houseNum)
+                adjSenate.remove(senateNum)
+
             if feature['properties']['ADDRESS'] is not None:
-                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "/n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentElecteds": len(adjHouse) + len(adjSenate), "HouseRep": houseNum, "SenateRep": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
+                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "\n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "X-Coord": test_point.x, "Y-Coord": test_point.y, "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentElecteds": totalAdjacentElecteds, "NonYesSenateVoteTally": nonYesSenateVoteTally, "HouseRep": houseNum, "SenateRep": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
             # print(feature['properties']['LINE'], feature['properties']['STANAME'], feature['properties']['MUNI'], houseNum, senateNum, adjHouse, adjSenate)
 
         df = pandas.json_normalize(data)
@@ -204,6 +223,57 @@ def getData(reportType='flat'):
         df['Adjacent Senate Districts'] = df['Adjacent Senate Districts'].apply(lambda x: ', '.join(x))
 
     df.to_csv(f'{reportType}.csv', index=False)
+
+def getHeatmapColor(value, min, max, colormap_name='viridis', for_kml=True):
+    if not (min <= value <= max):
+        raise ValueError("Value must be within the specified range [min_val, max_val]")
+
+    # Normalize the value to the range [0, 1]
+    norm_value = (value - min) / (max - min)
+    #print(norm_value)
+    # Get the colormap
+    cmap = matplotlib.colormaps[colormap_name]
+
+    # Get the color from the colormap
+    rgba = cmap(norm_value)
+
+    #return rgba
+    if for_kml:
+        #return '#{:02x}{:02x}{:02x}{:02x}'.format(rgba[3], rgba[2], rgba[1], rgba[0])
+        return f'{int(rgba[3] * 255):02x}{int(rgba[2] * 255):02x}{int(rgba[1] * 255):02x}{int(rgba[0] * 255):02x}'
+    else:
+        return matplotlib.colors.to_hex(rgba, keep_alpha=True)
+
+def createKML(filePath, outputName):
+
+    df = pandas.read_csv(filePath)
+    df = df.sort_values(by='Priority', ascending=False)
+    maxPriority = df['Priority'].max()
+    minPriority = df['Priority'].min()
+    stations = df.to_dict(orient='records')
+
+    map = Kml()
+    map.document.name = "Metra Stations"
+    #top_folder = map.newfolder(name="Metra Stations")
+
+    #priorities = df['Priority'].unique()
+    #for priority in priorities:
+    #currentFolder = top_folder.newfolder(name=f"Priority {priority}")
+    #stations = df.loc[(df['Priority'] == priority)]
+
+    #target_level = top_folder
+    target_level = map.document #NOTE: Google MyMaps seems to require style to be placed in the Document level
+    for station in stations:
+        placemark = target_level.newpoint(name=station["Station"], description="", coords=[(station['X-Coord'], station['Y-Coord'])])
+        #print(station['Priority'], minPriority, maxPriority)
+        placemark.iconstyle.color = getHeatmapColor(station['Priority'], minPriority, maxPriority, 'coolwarm')
+        placemark.iconstyle.icon.href = 'https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png'
+        for key in station.keys():
+            if not key in ['Station', 'X-Coord', 'Y-Coord']:
+                placemark.extendeddata.newdata(name=key, value=station[key])
+
+    # Save the KML file
+    map.save(f"{outputName}.kml")
 
 
 def main(kmlPath):
@@ -229,5 +299,7 @@ if __name__ == "__main__":
     # main(sys.argv[1])
     if len(sys.argv) == 2:
         getData(sys.argv[1])
+    elif sys.argv[1] == "map":
+        createKML(sys.argv[2], sys.argv[3])
     else:
         getData()
