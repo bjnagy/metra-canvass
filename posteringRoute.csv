@@ -1,481 +1,481 @@
-Line,Station,Address,GoogleMapsURL,X-Coord,Y-Coord,Municipality,County,TotalAdjacentElecteds,NonYesSenateVoteTally,HouseRep,SenateRep,Adjacent House Districts,Adjacent Senate Districts,Priority
-BNSF,Highlands,"1/4 mile North of the Intersection of County Line Rd. and 47th St.
-Hinsdale, Illinois 60521",https://goo.gl/maps/Ecma5hAYfk32,-87.91832494,41.80522759,Hinsdale,DuPage,6,3,82,41,"7, 45","4, 23",3.5
-BNSF,Hinsdale,"21 E Hinsdale Ave.
-Hinsdale, Illinois 60521",https://goo.gl/maps/YqyQ8T9BTSF2,-87.92827294,41.80298093,Hinsdale,DuPage,6,3,45,23,"7, 82","4, 41",3.5
-BNSF,West Hinsdale,"Hinsdale Ave. and Stough St.
-Hinsdale, Illinois 60521",https://goo.gl/maps/JaouvLTyarj,-87.94547389,41.79908892,Hinsdale,DuPage,6,3,45,23,"7, 82","4, 41",3.5
-BNSF,Westmont,"1 West Quincy
-Westmont, Illinois 60559",https://goo.gl/maps/yEruzz6mxyG2,-87.97637165,41.79560398,Westmont,DuPage,6,3,45,23,"7, 81","4, 41",3.5
-BNSF,Western Springs,"914 Burlington Ave.
-Western Springs, Illinois 60558",https://goo.gl/maps/PK8Txikxmk72,-87.90121186,41.80908404,Western Springs,Cook,7,3,82,41,"7, 8, 45","4, 23",3.428571429
-UP-NW,Crystal Lake,"70 E. Woodstock Ave. and Grant St.
-Crystal Lake, Illinois 60014",https://goo.gl/maps/oH27ZAM7aUx,-88.317016,42.24418076,Crystal Lake,McHenry,7,3,63,32,"66, 69, 70","33, 35",3.428571429
-UP-NW,Pingree Rd.,"570 Congress Pkwy. (at Pingree Rd.)
-Crystal Lake, Illinois 60014",https://goo.gl/maps/hHtXb3gDkdM2,-88.29805825,42.2341415,Crystal Lake,McHenry,7,3,63,32,"66, 69, 70","33, 35",3.428571429
-"RID, HC",Joliet,"4 N. Michigan
-Joliet, Illinois 60432",https://goo.gl/maps/5PvJBPD7s9s,-88.07917733,41.52424498,Joliet,Will,12,3,86,43,"37, 75, 80, 85, 97, 98","19, 38, 40, 49",3.25
-BNSF,Naperville,"105 E. 4th Ave.
-Naperville, Illinois 60540",https://goo.gl/maps/eRPbyWphb4K2,-88.14556022,41.77976861,Naperville,DuPage,15,3,41,21,"42, 47, 49, 81, 84, 85, 97","24, 25, 41, 42, 43, 49",3.2
-BNSF,Route 59,"1090 N. Route 59
-Aurora, Illinois 60504",https://goo.gl/maps/Q5PwqmEMRBp,-88.20874298,41.77806798,"Aurora, Naperville",DuPage,25,3,84,42,"41, 49, 50, 83, 97, 41, 42, 47, 49, 81, 84, 85, 97","21, 25, 49, 21, 24, 25, 41, 42, 43, 49",3.12
-UP-N,Indian Hill,"111 N. Green Bay Rd.
-Winnetka , Illinois 60093",https://goo.gl/maps/D2UbLfVGfu52,-87.72365849,42.0945034,Winnetka,Cook,4,2,18,9,57,29,2.5
-UP-N,Winnetka,"754 Elm St.
-Winnetka, Illinois 60093",https://goo.gl/maps/cNG8D9iQCDr,-87.73276193,42.10537172,Winnetka,Cook,4,2,18,9,57,29,2.5
-UP-N,Hubbard Woods,"1065 Gage St.
-Winnetka, Illinois 60093",https://goo.gl/maps/nYTTcFuUn8D2,-87.74367622,42.11836771,Winnetka,Cook,4,2,18,9,57,29,2.5
-UP-NW,Cary,"100 W. Main St. (at Northwest Hwy.)
-Cary, Illinois 60013",https://goo.gl/maps/QgsgmuA5sN32,-88.24140503,42.20911205,Cary,McHenry,4,2,63,32,52,26,2.5
-UP-NW,Woodstock,"90 Church Street
-Woodstock, Illinois 60098",https://goo.gl/maps/mVPBAQ2tp7w,-88.44742867,42.31706419,Woodstock,McHenry,4,2,63,32,69,35,2.5
-UP-W,Elburn,"43 W. 166 Keslinger Rd.
-Elburn, Illinois 60119",https://goo.gl/maps/yXSjbAH5BMw,-88.46413536,41.8907462,Elburn,Kane,4,2,65,33,70,35,2.5
-UP-N,Wilmette,"722 Green Bay Rd.
-Wilmette, Illinois 60091",https://goo.gl/maps/u14F6Ynn9kq,-87.70937555,42.07733666,Wilmette,Cook,5,2,18,9,"17, 57",29,2.4
-UP-N,Glencoe,"724 Green Bay Rd.
-Glencoe, Illinois 60022",https://goo.gl/maps/CDY8pXvcB5u,-87.75816729,42.13550063,Glencoe,Cook,5,2,58,29,"18, 57",9,2.4
-MD-N,Northbrook,"1401 Shermer Rd.
-Northbrook, Illinois 60062",https://goo.gl/maps/1N9vkMf1k682,-87.82777213,42.12686491,Northbrook,Cook,5,2,57,29,"17, 58",9,2.4
-BNSF,Lisle,"1000 Front Street
-Lisle, Illinois 60532",https://goo.gl/maps/5635fmEsKez,-88.07191839,41.7979475,Lisle,DuPage,6,2,42,21,"47, 81","24, 41",2.333333333
-MD-N,Round Lake,"Route 134 and Cedar Lake Rd.
-Round Lake , Illinois 60073",https://goo.gl/maps/aFKQyAMbVmr,-88.09401446,42.35465195,Round Lake,Lake,6,2,62,31,"52, 64","26, 32",2.333333333
-UP-W,Glen Ellyn,"551 Crescent Blvd. (at Main St.)
-Glen Ellyn, Illinois 60137",https://goo.gl/maps/xMrrGvqzXNs,-88.06471728,41.87643839,Glen Ellyn,DuPage,6,2,42,21,"46, 47","23, 24",2.333333333
-HC,Romeoville,"899 E. Romeo Rd
-Romeoville, Illinois 60446",https://goo.gl/maps/tSMcppGNkhM2,-88.04926045,41.63725723,Romeoville,Will,6,2,85,43,"82, 98","41, 49",2.333333333
-BNSF,Fairview Avenue,"Fairview Ave. and Burlington Ave.
-Downers Groove, Illinois 60515",https://goo.gl/maps/ppgVyPS44WK2,-87.99400297,41.79556343,Downers Grove,DuPage,7,2,81,41,"42, 45, 82","21, 23",2.285714286
-BNSF,Downers Grove Main St.,"600 Main St.
-Evanston, Illinois 60202",https://goo.gl/maps/mcjT8UqFE732,-88.00987304,41.79553441,Downers Grove,DuPage,7,2,81,41,"42, 45, 82","21, 23",2.285714286
-BNSF,Belmont,"5000 Belmont Road
-Downers Grove, Illinois 60515",https://goo.gl/maps/naP77iVWvfq,-88.03811821,41.79546435,Downers Grove,DuPage,7,2,81,41,"42, 45, 82","21, 23",2.285714286
-MD-N,Glenview,"1116 Depot Street
-Glenview, Illinois 60025",https://goo.gl/maps/7TjbVHrs5uN2,-87.80584785,42.07500726,Glenview,Cook,7,2,17,9,"55, 56, 57","28, 29",2.285714286
-UP-W,Elmhurst,"128 W. 1st St. (at York Rd.)
-Elmhurst, Illinois 60126",https://goo.gl/maps/wLSHBwicxuq,-87.94090425,41.89968363,Elmhurst,DuPage,7,2,45,23,"7, 46, 77","4, 39",2.285714286
-MD-N,Glen of North Glenview,"3000 Old Willow Rd.
-Glenview, Illinois 60025",https://goo.gl/maps/iPMbLzLzgcp,-87.81574323,42.09757472,Glenview,Cook,7,2,17,9,"55, 56, 57","28, 29",2.285714286
-NCS,Buffalo Grove,"825 Commerce Ct.
-Buffalo Grove, Illinois 60089",https://goo.gl/maps/c7cnSugWzs22,-87.94144733,42.16910859,Buffalo Grove,Lake,8,2,59,30,"51, 54, 57","26, 27, 29",2.25
-UP-NW,Arlington Heights,"45 W. Northwest Highway
-Arlington Heights, Illinois 60004",https://goo.gl/maps/aEKbnyNpvpF2,-87.98368827,42.0841429,Arlington Heights,Cook,9,2,54,27,"51, 53, 56, 57","26, 28, 29",2.222222222
-UP-NW,Arlington Park,"2121 W. Northwest Highway
-Arlington Heights, Illinois 60004",https://goo.gl/maps/sh4WDJtpgQt,-88.0090612,42.09544352,Arlington Heights,Cook,9,2,54,27,"51, 53, 56, 57","26, 28, 29",2.222222222
-MD-W,Big Timber Road,"2025 Big Timber Road
-Elgin, Illinois 60123",https://goo.gl/maps/CycjyJtcQFU2,-88.32786663,42.05865433,Elgin,Kane,9,2,66,33,"43, 49, 65, 70","22, 25, 35",2.222222222
-MD-W,Elgin,"109 W. Chicago St.
-Elgin, Illinois 60123",https://goo.gl/maps/CsRtucUucom,-88.28632845,42.03620349,Elgin,Kane,9,2,43,22,"49, 65, 66, 70","25, 33, 35",2.222222222
-MD-W,National Street,"85 National Street
-Elgin, Illinois 60120",https://goo.gl/maps/Vy9Ag8K3gVk,-88.27863721,42.02643532,Elgin,Kane,9,2,49,25,"43, 65, 66, 70","22, 33, 35",2.222222222
-MD-W,Hanover Park,"1975 W Lake St.
-Hanover Park, Illinois 60133",https://goo.gl/maps/8htfKm28sMs,-88.14922889,41.9881334,Hanover Park,"Cook, DuPage",10,2,56,28,"44, 46, 48, 49","22, 23, 24, 25",2.2
-MD-N,Golf,"1 Overlook Drive
-Golf , Illinois 60029",https://goo.gl/maps/i2K965tLtkP2,-87.79715957,42.05829746,"Golf, Glenview",Cook,11,2,17,9,"15, 17, 55, 56, 57","8, 9, 28, 29",2.181818182
-MD-W,Bartlett,"120 E. Railroad Avenue
-Bartlett, Illinois 60103",https://goo.gl/maps/i8fLMZguv8K2,-88.18611439,41.99251258,Bartlett,Cook,12,2,49,25,"43, 44, 47, 48, 56, 65","22, 24, 28, 33",2.166666667
-MD-W,Schaumburg,"2000 S. Springinsguth Rd.
-Schaumburg, Illinois 60193",https://goo.gl/maps/2odCY5aBv4U2,-88.11823041,41.9892528,"Schaumburg, Roselle","Cook, DuPage",14,2,56,28,"44, 48, 51, 53, 48, 56","22, 24, 26, 27, 24, 28",2.142857143
-BNSF,Clarendon Hills,"1 South Prospect Ave
-Clarendon Hills, Illinois 60514",https://goo.gl/maps/pqmxg7ujTQC2,-87.95405123,41.79715001,Clarendon Hills,DuPage,2,1,45,23,,,1.5
-UP-W,Bellwood,"105 Frederick Ave.
-Bellwood, Illinois 60104",https://goo.gl/maps/AEaQbQM1kpS2,-87.88267525,41.89143151,Bellwood,Cook,2,1,7,4,,,1.5
-UP-N,Kenilworth,"400 Richmond Rd.
-Kenilworth, Illinois 60043",https://goo.gl/maps/phxUBJ2bWqF2,-87.71690121,42.08630345,Kenilworth,Cook,2,1,18,9,,,1.5
-UP-N,Highwood,"317 Green Bay Rd.
-Highwood, Illinois 60040",https://goo.gl/maps/8CzbXSuJbxk,-87.81070942,42.20336015,Highwood,Lake,2,1,58,29,,,1.5
-UP-N,Lake Forest,"691 N. Western Ave.
-Lake Forest, Illinois 60045",https://goo.gl/maps/WJ7LLdqKr5B2,-87.8397867,42.25244427,Lake Forest,Lake,2,1,58,29,,,1.5
-UP-N,Great Lakes,"3000 S Sheridan Road
-North Chicago, Illinois 60088",https://goo.gl/maps/eAsdr1JxJsT2,-87.84662614,42.30698511,North Chicago,Lake,2,1,58,29,,,1.5
-MD-N,Fox Lake,"Nippersink Blvd. At Grand Ave.
-Fox Lake, Illinois 60020",https://goo.gl/maps/H9gry58J4zJ2,-88.18240953,42.39835696,Fox Lake,Lake,2,1,64,32,,,1.5
-MD-N,Ingleside,"Washington St. and Rollins Rd.
-Fox Lake, Illinois 60041",https://goo.gl/maps/ATWfUqHSndx,-88.15354833,42.38380252,Fox Lake,Lake,2,1,64,32,,,1.5
-MD-N,Lake Forest,"911 Telegraph Road
-Lake Forest , Illinois 60045",https://goo.gl/maps/16GhNbrCLK22,-87.87458564,42.22366976,Lake Forest,Lake,2,1,58,29,,,1.5
-UP-NW,Fox River Grove,"4015 N. Northwest Highway
-Fox River Grove, Illinois 60021",https://goo.gl/maps/JgnuMWh8EDo,-88.21946288,42.19783448,Fox River Grove,McHenry,2,1,52,26,,,1.5
-UP-NW,Harvard,"1 N. Ayer Street
-Harvard, Illinois 60033",https://goo.gl/maps/bdwwG5Ds7mR2,-88.61739495,42.41963993,Harvard,McHenry,2,1,69,35,,,1.5
-MD-W,Medinah,"Medinah Rd., 1 block North of Irving Park Rd.
-DuPage County, Illinois 60157",https://goo.gl/maps/r9jpvBZTxy22,-88.05236187,41.97855845,unincorporated,DuPage,2,1,48,24,,,1.5
-MD-W,Itasca,"Irving Park Rd. (Rt.19) and Maple St.
-Itasca, Illinois 60143",https://goo.gl/maps/xZJiaoe4RXL2,-88.01406091,41.97162446,Itasca,DuPage,2,1,48,24,,,1.5
-UP-W,Berkeley,"5900 W. Park Avenue
-Berkeley, Illinois 60163",https://goo.gl/maps/3gtmvro2cC32,-87.91575014,41.89617985,Berkeley,Cook,2,1,7,4,,,1.5
-UP-W,La Fox,"40 W. 999 Keslinger Rd.
-Kane County, Illinois 60134",https://goo.gl/maps/6AmjqQQq7JG2,-88.4118113,41.88671688,unincorporated,Kane,2,1,65,33,,,1.5
-UP-N,Braeside,"10 N. St. Johns Ave.
-Highland Park, Illinois 60035",https://goo.gl/maps/iBrAhc82TdS2,-87.77268528,42.15278426,Highland Park,Lake,3,1,58,29,57,,1.333333333
-UP-N,Ravinia,"510 Roger Williams Ave.
-Highland Park, Illinois 60035",https://goo.gl/maps/JKa5aKG9QaL2,-87.78296135,42.16503773,Highland Park,Lake,3,1,58,29,57,,1.333333333
-UP-N,Highland Park,"1700 St. Johns Ave.
-Highland Park, Illinois 60035",https://goo.gl/maps/W9SuxhjKeoL2,-87.79759236,42.18327149,Highland Park,Lake,3,1,58,29,57,,1.333333333
-MD-N,Deerfield,"860 Deerfield Rd., 2 blks. W. of Rt.43
-Deerfield, Illinois 60015",https://goo.gl/maps/Gh9hPJr4VQ92,-87.84977663,42.16801878,Deerfield,Lake,3,1,58,29,57,,1.333333333
-MD-N,Lake Cook Road,"601 Lake Cook Road
-Deerfield, Illinois 60015",https://goo.gl/maps/Vf4cJWvFS1R2,-87.84105411,42.15185997,Deerfield,"Cook, Lake",3,1,57,29,58,,1.333333333
-UP-NW,Barrington,"201 S. Spring Street
-Barrington, Illinois 60010",https://goo.gl/maps/4uDupdANzkJ2,-88.13216576,42.15288955,Barrington,Cook,3,1,52,26,51,,1.333333333
-UP-NW,McHenry (Branch Line),"4005 Main Street
-McHenry, Illinois 60050",https://goo.gl/maps/CHdQEZLqAeS2,-88.27615912,42.34357427,McHenry,McHenry,3,1,63,32,64,,1.333333333
-MD-W,Roselle,"540 Irving Park Rd.
-Roselle, Illinois 60172",https://goo.gl/maps/U23zQmY7dC42,-88.06719112,41.98154446,Roselle,DuPage,4,1,48,24,56,28,1.25
-NCS,Prospect Heights,"55 South Wolf Road
-Prospect Heights, Illinois 60070",https://goo.gl/maps/nqpvkhvwMAM2,-87.90788902,42.09233035,"Prospect Heights, Mount Prospect",Cook,4,1,54,27,57,29,1.25
-NCS,Antioch,"305 Depot Street
-Antioch, Illinois 60002",https://goo.gl/maps/BRatSF3nmk52,-88.09234448,42.48145871,Antioch,Lake,4,1,64,32,61,31,1.25
-HC,Willow Springs,"87th St. and Archer Ave.
-Willow Springs, Illinois 60480",https://goo.gl/maps/quK4prboxy92,-87.8783414,41.7333969,Willow Springs,Cook,4,1,82,41,36,18,1.25
-MED,Matteson,"215th St. and Main St.
-Matteson, Illinois 60443",https://goo.gl/maps/EZyC8Bco5A92,-87.70233873,41.49855323,Matteson,Cook,4,1,38,19,80,40,1.25
-UP-N,Lake Bluff,"600 N. Sheridan Rd.
-Lake Bluff, Illinois 60044",https://goo.gl/maps/hx1NdYL7pb82,-87.84674277,42.27983467,Lake Bluff,Lake,4,1,58,29,60,30,1.25
-MD-W,Wood Dale,"199 Division Street
-Wood Dale, Illinois 60191",https://goo.gl/maps/LUtT5WbmVwH2,-87.97477519,41.96237633,Wood Dale,DuPage,4,1,48,24,77,39,1.25
-UP-W,River Forest,"8001 W. Central Avenue
-River Forest, Illinois 60305",https://goo.gl/maps/2SxrEUE3wC42,-87.8246208,41.8868592,River Forest,Cook,4,1,78,39,7,4,1.25
-UP-W,College Avenue,"303 N. President Street
-Wheaton, Illinois 60187",https://goo.gl/maps/GrULFoeoCS62,-88.09036984,41.86830083,Wheaton,DuPage,4,1,42,21,47,24,1.25
-UP-W,Wheaton,"402 W. Front St.
-Wheaton, Illinois 60187",https://goo.gl/maps/id5oqm4sKmk,-88.11209071,41.86439222,Wheaton,DuPage,4,1,47,24,42,21,1.25
-UP-W,Winfield,"Jewell Rd. and Winfield Rd.
-Winfield, Illinois 60190",https://goo.gl/maps/uexrR5X32Cz,-88.15681342,41.86990484,Winfield,DuPage,4,1,47,24,49,25,1.25
-SWS,Manhattan,"15601 W. Sweedler Rd.
-Manhattan , Illinois 60442",https://goo.gl/maps/fTf6ChiYZHB2,-87.98872104,41.41895178,Manhattan,Will,4,1,80,40,86,43,1.25
-NCS,Lake Villa,"129 Railroad Ave.
-Lake Villa, Illinois 60046",https://goo.gl/maps/GmuMe32Z8D12,-88.07927285,42.41754884,Lake Villa,Lake,5,1,64,32,"61, 62",31,1.2
-UP-W,Lombard,"20 S Main St.
-Lombard, Illinois 60148",https://goo.gl/maps/i8s9q5mm66C2,-88.01903418,41.88636499,Lombard,DuPage,5,1,42,21,"45, 46",23,1.2
-UP-W,Villa Park,"349 N Ardmore Ave.
-Villa Park, Illinois 60181",https://goo.gl/maps/7HR6jpgaQUR2,-87.97740483,41.89639893,Villa Park,DuPage,5,1,46,23,"42, 45",21,1.2
-RID,Mokena,"Mokena St. and Front St.
-Mokena, Illinois 60448",https://goo.gl/maps/HXZorKLB4kq,-87.8867437,41.53101845,Mokena,Will,5,1,37,19,"38, 80",40,1.2
-RID,Hickory Creek,"9430 Hickory Creek Dr.
-Mokena, Illinois 60448",https://goo.gl/maps/LGeKPTbuwyH2,-87.8457051,41.54879034,Mokena,Will,5,1,37,19,"38, 80",40,1.2
-SWS,Palos Park,"123rd St. and 82nd Ave.
-Palos Park, Illinois 60464",https://goo.gl/maps/1Vfd1ggdvTq,-87.82102599,41.66834591,Palos Park,Cook,5,1,35,18,"36, 82",41,1.2
-MED,Richton Park,"Sauk Trail, East of Governors Hwy.
-Richton Park, Illinois 60471",https://goo.gl/maps/vwHajVvW6V12,-87.70915581,41.48583031,Richton Park,Cook,5,1,80,40,"38, 79",19,1.2
-MED,University Park,"1900 University Parkway
-University Park, Illinois 60466",https://goo.gl/maps/WDrgjo4KWzJ2,-87.72312944,41.45965041,University Park,Will,5,1,80,40,"38, 79",19,1.2
-MD-N,Grayslake,"Lake St. and St. Paul St.
-Grayslake , Illinois 60030",https://goo.gl/maps/PMPi4BUkAHR2,-88.04335117,42.33360485,Grayslake,Lake,5,1,62,31,"52, 61",26,1.2
-UP-NW,Palatine,"137 W. Wood
-Palatine, Illinois 60067",https://goo.gl/maps/1BuV9zK79s42,-88.04817046,42.11284144,Palatine,Cook,5,1,51,26,"53, 54",27,1.2
-UP-W,Oak Park Marion St.,"1115 W. North Blvd.
-Oak Park, Illinois 60301",https://goo.gl/maps/1TtyHY5fmh52,-87.80152846,41.88704807,Oak Park,Cook,5,1,78,39,"7, 8",4,1.2
-UP-W,Maywood,"450 W. St. Charles
-Maywood, Illinois 60153",https://goo.gl/maps/VTk5SnaWJH12,-87.83868724,41.88834233,Maywood,Cook,5,1,7,4,"77, 78",39,1.2
-NCS,Washington St.,"330 W. Washington St.
-Grayslake , Illinois 60030",https://goo.gl/maps/KeBbyxPa3ek,-88.05051305,42.35971226,Grayslake,Lake,5,1,62,31,"52, 61",26,1.2
+Line,Station,Address,GoogleMapsURL,X-Coord,Y-Coord,Municipality,County,TotalAdjacentSenate,NonYesSenateVoteTally,TotalAdjacentHouse,Priority,HouseRep,SenateRep,Adjacent House Districts,Adjacent Senate Districts
 MD-N,Prairie Crossing/Libertyville,"2401 Midlothian Road
-Libertyville, Illinois 60048",https://goo.gl/maps/PwQBG3NFmm42,-88.01505079,42.3208843,Libertyville,Lake,6,1,62,31,"52, 59","26, 30",1.166666667
-NCS,Wheeling,"400 Town Street
-Wheeling, Illinois 60090",https://goo.gl/maps/m8u5VMPvDEK2,-87.92716703,42.13652194,Wheeling,Cook,6,1,59,30,"54, 57","27, 29",1.166666667
-NCS,Mundelein,"205 N. Archer Ave.
-Mundelein, Illinois 60060",https://goo.gl/maps/FMm29NPVV3C2,-87.99783985,42.26688585,Mundelein,Lake,6,1,59,30,"52, 62","26, 31",1.166666667
-BNSF,Berwyn,"6801 Windsor Ave.
-Berwyn, Illinois 60402",https://goo.gl/maps/6yHSComWNzB2,-87.79351938,41.83331174,Berwyn,Cook,6,1,2,1,"8, 21","4, 11",1.166666667
-BNSF,Hollywood (Zoo Stop),"Golf Road and Hollywood Ave.
-Brookfield, Illinois 60513",https://goo.gl/maps/TT2SQ1J7ues,-87.83372903,41.82428509,Brookfield,Cook,6,1,2,1,"8, 21","4, 11",1.166666667
-BNSF,Brookfield,"8858 Burlington Ave.
-Brookfield, Illinois 60513",https://goo.gl/maps/EG9c3d1kmPP2,-87.84323871,41.82213825,Brookfield,Cook,6,1,2,1,"8, 21","4, 11",1.166666667
-BNSF,Congress Park,"1/2 mile West of Maple St. on Burlington Ave.
-Brookfield, Illinois 60513",https://goo.gl/maps/XwHV9RfcJaT2,-87.85757084,41.8189168,Brookfield,Cook,6,1,2,1,"8, 21","4, 11",1.166666667
-HC,Lemont,"101 Main St.
-Lemont, Illinois 60439",https://goo.gl/maps/me9nUSUVQpk,-88.0025694,41.67379271,Lemont,Cook,6,1,82,41,"37, 85","19, 43",1.166666667
-RID,New Lenox,"300 N. Church St.
-New Lenox, Illinois 60451",https://goo.gl/maps/C6Ycev66C7o,-87.96522458,41.51453635,New Lenox,Will,6,1,37,19,"80, 86","40, 43",1.166666667
-MED,Flossmoor,"Flossmoor Rd.and Sterling Ave.
-Flossmoor, Illinois 60422",https://goo.gl/maps/DuDr4fK4Ka52,-87.67841008,41.54336613,Flossmoor,Cook,6,1,30,15,"38, 80","19, 40",1.166666667
-MED,Olympia Fields,"203rd St., 2 blocks East of Kedzie Ave.
-Olympia Fields, Illinois 60461",https://goo.gl/maps/MrbNYsY3C2k,-87.69023483,41.52116779,Olympia Fields,Cook,6,1,38,19,"30, 80","15, 40",1.166666667
-NCS,Prairie Crossing/Libertyville,"3001 Midlothian Road
-Libertyville, Illinois 60048",https://goo.gl/maps/zn28RcvWXrQ2,-88.01733479,42.31794271,Libertyville,Lake,6,1,62,31,"52, 59","26, 30",1.166666667
-MD-N,Libertyville,"200 W. Lake St. at Milwaukee Ave.
-Libertyville, Illinois 60048",https://goo.gl/maps/zirusuNazE12,-87.95621571,42.29104722,Libertyville,Lake,6,1,62,31,"52, 59","26, 30",1.166666667
-MD-W,Bensenville,"110 W. Main St.
-Bensenville, Illinois 60106",https://goo.gl/maps/VC7ZRu762m82,-87.94182884,41.95702039,Bensenville,DuPage,6,1,77,39,"48, 56","24, 28",1.166666667
-MD-W,Mannheim,"Front St. and Lincoln St.
-Franklin Park, Illinois 60130",https://goo.gl/maps/CuFH514SBfS2,-87.88405157,41.94177268,Franklin Park,Cook,6,1,77,39,"20, 45","10, 23",1.166666667
-MD-W,Franklin Park,"3148 Rose Street
-Franklin Park, Illinois 60131",https://goo.gl/maps/VdrLkvp3YAQ2,-87.86650033,41.93649102,Franklin Park,Cook,6,1,77,39,"20, 45","10, 23",1.166666667
-UP-W,Geneva,"328 Crescent Place
-Geneva, Illinois 60134",https://goo.gl/maps/xsiWbwtrJdS2,-88.31007014,41.88155024,Geneva,Kane,6,1,83,42,"49, 65","25, 33",1.166666667
-BNSF,La Vergne,"Windsor and Ridgeland Ave.
-Berwyn, Illinois 60402",https://goo.gl/maps/oKZAVNYJZZ72,-87.78400649,41.83544681,Berwyn,Cook,6,1,2,1,"8, 21","4, 11",1.166666667
-NCS,Belmont Avenue/Franklin Park,"9280 Belmont Avenue
-Franklin Park, Illinois 60131",https://goo.gl/maps/iMVnpizqieF2,-87.8603629,41.93860306,Franklin Park,Cook,6,1,20,10,"45, 77","23, 39",1.166666667
-SWS,Laraway Road,"1861 Village Station Blvd.
-New Lenox, Illinois 60451",https://goo.gl/maps/DrMoJ2W98G12,-87.95996981,41.48478456,New Lenox,Will,6,1,80,40,"37, 86","19, 43",1.166666667
-NCS,Vernon Hills,"75 East Rt 45
-Vernon Hills, Illinois 60061",https://goo.gl/maps/mSZAauio9ck,-87.96473907,42.21550055,Vernon Hills,Lake,7,1,59,30,"51, 52, 62","26, 31",1.142857143
-BNSF,LaGrange Stone Ave.,"701 W. Burlington Ave
-LaGrange, Illinois 60525",https://goo.gl/maps/R8eFckcBK7q,-87.87838258,41.81423291,LaGrange,Cook,7,1,8,4,"2, 7, 21","1, 11",1.142857143
-BNSF,LaGrange Road,"25 W. Burlington Rd.
-LaGrange, Illinois 60525",https://goo.gl/maps/UHsnSKkh3H42,-87.87097277,41.81589945,LaGrange,Cook,7,1,8,4,"2, 7, 21","1, 11",1.142857143
-MED,Calumet,"Wood St., South of 174th St.
-East Hazel Crest, Illinois 60429",https://goo.gl/maps/8EeVhDD3zn92,-87.66266514,41.57288793,"East Hazel Crest, Homewood",Cook,7,1,30,15,"29, 38, 80","19, 40",1.142857143
-MED,Homewood,"Ridge Rd. at Harwood Ave.
-Homewood, Illinois 60430",https://goo.gl/maps/SNt2M9kPScz,-87.66814554,41.56268924,Homewood,Cook,7,1,30,15,"29, 38, 80","19, 40",1.142857143
-UP-N,Main St. Evanston,"79th St. at Exchange Ave.
-Chicago, Illinois 60649",https://goo.gl/maps/E7ae2zQR9PC2,-87.68014135,42.03361038,Evanston,Cook,7,1,18,9,"14, 16, 17","7, 8",1.142857143
-UP-N,Davis St. Evanston,"901 Davis St.
-Evanston, Illinois 60201",https://goo.gl/maps/nudNB191VqQ2,-87.68468992,42.04782964,Evanston,Cook,7,1,18,9,"14, 16, 17","7, 8",1.142857143
-UP-N,Central St. Evanston,"1826 Central St.
-Evanston, Illinois 60201",https://goo.gl/maps/Qycq9NgK7RL2,-87.69818692,42.06401185,Evanston,Cook,7,1,18,9,"14, 16, 17","7, 8",1.142857143
-UP-N,Fort Sheridan,"461 W. Old Elm Road
-Highwood, Illinois 60035",https://goo.gl/maps/54xdVcNfCWK2,-87.82111472,42.21739436,"Highwood, Highland Park, Lake Forest",Lake,7,1,58,29,"57, 58, 58","29, 29",1.142857143
-MD-N,Morton Grove,"8501 Lehigh Ave
-Morton Grove, Illinois 60053",https://goo.gl/maps/aKdc6ho3vKJ2,-87.78502428,42.03497563,Morton Grove,Cook,7,1,15,8,"16, 17, 55","9, 28",1.142857143
-BNSF,Cicero,"26th and Cicero
-Cicero, Illinois 60804",https://goo.gl/maps/xBLYdJVepeN2,-87.74515566,41.84425199,Cicero,Cook,8,1,2,1,"8, 21, 23","4, 11, 12",1.125
-UP-N,Waukegan,"95 N. Spring St.
-Waukegan, Illinois 60085",https://goo.gl/maps/x43h61ASEwk,-87.82813821,42.36009759,Waukegan,Lake,8,1,60,30,"52, 59, 61, 62","26, 31",1.125
-SWS,Orland Park 143rd St.,"143rd St. and Southwest Hwy.
-Orland Park, Illinois 60462",https://goo.gl/maps/D2igE3Raiir,-87.85828433,41.63181573,Orland Park,Cook,9,1,35,18,"27, 28, 37, 82","14, 19, 41",1.111111111
-SWS,Orland Park 153rd St.,"10401 W. 153rd Street
-Orland Park, Illinois 60462",https://goo.gl/maps/6rfWK5FTXAG2,-87.87328216,41.61124632,Orland Park,Cook,9,1,27,14,"28, 35, 37, 82","18, 19, 41",1.111111111
-SWS,Orland Park 179th St.,"179th St. and Southwest Hwy.
-Orland Park, Illinois 60462",https://goo.gl/maps/8mDuLYCMiYo,-87.902486,41.56380957,Orland Park,Cook,9,1,37,19,"27, 28, 35, 82","14, 18, 41",1.111111111
-BNSF,Harlem Avenue,"7135 Windsor Ave.
-Berwyn, Illinois 60402",https://goo.gl/maps/kwbUwrpCfTk,-87.80194921,41.83142243,"Berwyn, Riverside",Cook,10,1,2,1,"8, 21, 2, 21","4, 11, 1, 11",1.1
-BNSF,Aurora,"233 N. Broadway
-Aurora, Illinois 60505",https://goo.gl/maps/FHV1MX466Ts,-88.30910316,41.7594713,Aurora,Kane,10,1,50,25,"41, 49, 83, 84, 97","21, 42, 49",1.1
-UP-W,Melrose Park,"1801 W. Main St.
-Melrose Park, Illinois 60160",https://goo.gl/maps/xT1B2zW13a52,-87.85586278,41.89024452,"Melrose Park, Maywood",Cook,10,1,7,4,"77, 78, 7, 77, 78","39, 4, 39",1.1
-UP-NW,Des Plaines,"1501 Miner St.
-Des Plaines, Illinois 60016",https://goo.gl/maps/oSk4gmuX35m,-87.88665621,42.04085616,Des Plaines,Cook,11,1,55,28,"20, 53, 56, 57, 77","10, 27, 29, 39",1.090909091
-UP-NW,Cumberland,"475 E. Northwest Highway
-Des Plaines, Illinois 60016",https://goo.gl/maps/bzgeEF9xBa32,-87.91227856,42.05229182,Des Plaines,Cook,11,1,53,27,"20, 55, 56, 57, 77","10, 28, 29, 39",1.090909091
-MED,211th St. Lincoln Hwy.,"3200 W. 211th St.
-Olympia Fields, Illinois 60461",https://goo.gl/maps/fSZa5TTdXiN2,-87.69814434,41.50631011,"Olympia Fields, Park Forest, Matteson",Cook,15,1,38,19,"30, 80, 38, 79, 80, 38, 80","15, 40, 19, 40, 19, 40",1.066666667
-RID,Tinley Park,"6700 South St.
-Tinley Park, Illinois 60477",https://goo.gl/maps/RHhq3mFk2Qv,-87.78275859,41.57601807,Tinley Park,Cook,8,0,38,19,"27, 28, 30, 37","14, 15",0
-RID,80th Avenue/Tinley Park,"18001 S. 80th Ave.
-Tinley Park, Illinois 60477",https://goo.gl/maps/SXJB58yvXin,-87.80954685,41.56443932,Tinley Park,Cook,8,0,38,19,"27, 28, 30, 37","14, 15",0
-MED-BI,Burr Oak,"Burr Oak Ave. near Lincoln St.
-Blue Island, Illinois 60406",https://goo.gl/maps/MWWBnTfhJ9t,-87.66880472,41.66233952,"Blue Island, Calumet Park",Cook,8,0,28,14,"27, 30, 27, 28","15, 14",0
-RID,Oak Forest,"4850 W.159th St.
-Oak Forest, Illinois 60452",https://goo.gl/maps/sGa25mmGzHU2,-87.73861644,41.60437467,Oak Forest,Cook,7,0,30,15,"27, 28, 38","14, 19",0
-UP-NW,Dee Road,"950 Busse Highway
-Park Ridge, Illinois 60068",https://goo.gl/maps/WXv96WbzJJL2,-87.85637988,42.02407486,Park Ridge,Cook,7,0,55,28,"15, 20, 56","8, 10",0
-UP-NW,Park Ridge,"100 S. Summit Ave.
-Park Ridge, Illinois 60068",https://goo.gl/maps/FFKQjgqq2PU2,-87.83170316,42.01013057,Park Ridge,Cook,7,0,55,28,"15, 20, 56","8, 10",0
-NCS,O'Hare Transfer,"330 W. Washington St.
-Grayslake , Illinois 60030",https://goo.gl/maps/idhBBofhD5F2,-87.88061662,41.99566561,"Chicago, Rosemont",Cook,6,0,20,10,"55, 77","28, 39",0
-HC,Summit,"Center St. and Hanover Ave.
-Summit, Illinois 60501",https://goo.gl/maps/1rmPzFFPwsA2,-87.80970342,41.79502321,Summit,Cook,6,0,21,11,"1, 2, 22",1,0
-SWS,Oak Lawn Patriot Station,"9525 S. Tulley Ave.
-Oak Lawn, Illinois 60453",https://goo.gl/maps/GHbqU9yufLF2,-87.74870255,41.71956981,Oak Lawn,Cook,6,0,36,18,"31, 32, 35",16,0
-NCS,Rosemont,"10005 Balmoral Avenue
-Rosemont, Illinois 60018",https://goo.gl/maps/xyzM4u93Day,-87.87375802,41.97570052,Rosemont,Cook,6,0,20,10,"55, 77","28, 39",0
-RID,Midlothian,"3750 W. 147th St.
-Midlothian, Illinois 60445",https://goo.gl/maps/BAtmdWycWbB2,-87.71220158,41.62623169,Midlothian,Cook,5,0,30,15,"27, 28",14,0
-RID/RID-B,Vermont St. Blue Island,"2300 W. Grove St.
-Blue Island, Illinois 60406",https://goo.gl/maps/nd6Ja3U8sFm,-87.6775759,41.65470855,Blue Island,Cook,5,0,28,14,"27, 30",15,0
-MED-BI,Blue Island,"Vermont St. near Irving St.
-Blue Island, Illinois 60406",https://goo.gl/maps/t6HaszfGfGz,-87.67590587,41.65600639,Blue Island,Cook,5,0,28,14,"27, 30",15,0
-RID-B,Prairie Street,"2100 W. Prairie St.
-Blue Island, Illinois 60406",https://goo.gl/maps/SUexzmLrtL22,-87.67505238,41.66240812,Blue Island,Cook,5,0,28,14,"27, 30",15,0
-RID-B,123rd Street,"2120 W. 123rd St.
-Blue Island, Illinois 60406",https://goo.gl/maps/DxUkrRMaCey,-87.67358394,41.67034637,Blue Island,Cook,5,0,28,14,"27, 30",15,0
-RID-B,119th Street,"2040 W. 119th St.
-Blue Island, Illinois 60406",https://goo.gl/maps/s8iRDP6j4pJ2,-87.6724829,41.67657578,"Blue Island, Chicago",Cook,5,0,28,14,"27, 30",15,0
-MED,Riverdale,"137th St. and Illinois St.
-Riverdale, Illinois 60827",https://goo.gl/maps/2TnKnUNbCWp,-87.62327192,41.64648273,Riverdale,Cook,5,0,28,14,"29, 30",15,0
-MED,Ivanhoe,"144th St. and Tracy St.
-Riverdale, Illinois 60827",https://goo.gl/maps/XqBKasy9B1s,-87.63013961,41.63367074,Riverdale,Cook,5,0,28,14,"29, 30",15,0
-"MD-W, NCS",River Grove,"8421 Arnold Ave.
-River Grove, Illinois 60171",https://goo.gl/maps/tAcfwTJymkC2,-87.83643212,41.93102196,River Grove,Cook,5,0,20,10,"77, 78",39,0
-MD-W,Elmwood Park,"7600 W. Grand Ave.
-Elmwood Park, Illinois 60707",https://goo.gl/maps/VCnQwXtPt462,-87.8151655,41.92502786,Elmwood Park,Cook,5,0,77,39,"20, 78",10,0
-SWS,Palos Heights,"11451 Southwest Highway
-Palos Heights, Illinois 60465",https://goo.gl/maps/vkpjXULSFeA2,-87.8071735,41.68197465,Palos Heights,Cook,5,0,35,18,"27, 36",14,0
-BNSF,Riverside,"90 Bloomingbank Road
-Riverside, Illinois 60546",https://goo.gl/maps/zK6CdLLgH2J2,-87.82022148,41.8273281,Riverside,Cook,4,0,2,1,21,11,0
-HC,Lockport,"13th St. and State St.
-Lockport, Illinois 60441",https://goo.gl/maps/2J1NzBYVBq12,-88.06046053,41.58478749,Lockport,Will,4,0,85,43,37,19,0
-MED,147th St. Sibley Blvd.,"147th St. and Clinton St.
-Harvey, Illinois 60426",https://goo.gl/maps/1PXDcyUQgHS2,-87.63596701,41.62269858,Harvey,Cook,4,0,30,15,28,14,0
-MED,Harvey,"Park Ave. and 154th St.
-Harvey, Illinois 60429",https://goo.gl/maps/58TJyBgvegS2,-87.64369006,41.60843393,Harvey,Cook,4,0,30,15,28,14,0
-NCS,Schiller Park,"4555 Ruby Street
-Schiller Park, Illinois 60176",https://goo.gl/maps/9bvTzc6BA682,-87.87037801,41.96284263,Schiller Park,Cook,4,0,20,10,77,39,0
-RID,Robbins,"139th St. and Utica Ave.
-Robbins, Illinois 60472",https://goo.gl/maps/Aew7ywSL9kA2,-87.69453703,41.6408526,Robbins,Cook,3,0,28,14,27,,0
-MED-BI,Ashland Avenue,"Ashland Ave. near 124th St.
-Calumet Park, Illinois 60827",https://goo.gl/maps/qHurM98o5Mt,-87.66063935,41.66938921,"Calumet Park, Chicago",Cook,3,0,28,14,27,,0
-SWS,Worth,"110th St. and Depot Rd.
-Worth, Illinois 60482",https://goo.gl/maps/U8KnRPRnhHq,-87.79600186,41.69144444,Worth,Cook,3,0,36,18,35,,0
+Libertyville, Illinois 60048",https://goo.gl/maps/PwQBG3NFmm42,-88.0150507859519,42.3208843007399,Libertyville,Lake,3,1,3,2.0,62,31,"52, 59","26, 30"
 UP-N,Kenosha,"5414 13th Avenue
-Kenosha, Wisconsin 53140",https://goo.gl/maps/iQ7D2dBk9Ck,-87.82601894,42.58580646,"Kenosha, Wisc",Kenosha,2,0,,,,,0
+Kenosha, Wisconsin 53140",https://goo.gl/maps/iQ7D2dBk9Ck,-87.8260189381397,42.585806463395,"Kenosha, Wisc",Kenosha,1,0,1,0.0,,,,
+UP-N,Wilmette,"722 Green Bay Rd.
+Wilmette, Illinois 60091",https://goo.gl/maps/u14F6Ynn9kq,-87.7093755464658,42.0773366582935,Wilmette,Cook,2,2,3,5.0,18,9,"17, 57",29
+MD-W,Roselle,"540 Irving Park Rd.
+Roselle, Illinois 60172",https://goo.gl/maps/U23zQmY7dC42,-88.0671911169383,41.9815444591964,Roselle,DuPage,2,1,2,2.0,48,24,56,28
 MED,27th Street,"27th St., East of Ellis Ave.
-Chicago, Illinois 60616",https://goo.gl/maps/6SZGTXg3viz,-87.61346726,41.84424429,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60616",https://goo.gl/maps/6SZGTXg3viz,-87.6134672616335,41.8442442924039,Chicago,Cook,1,0,1,0.0,26,13,,
+RID,Tinley Park,"6700 South St.
+Tinley Park, Illinois 60477",https://goo.gl/maps/RHhq3mFk2Qv,-87.7827585899487,41.5760180686091,Tinley Park,Cook,3,0,5,0.0,38,19,"27, 28, 30, 37","14, 15"
+NCS,O'Hare Transfer,"330 W. Washington St.
+Grayslake , Illinois 60030",https://goo.gl/maps/idhBBofhD5F2,-87.8806166248952,41.9956656144231,"Chicago, Rosemont",Cook,3,0,3,0.0,20,10,"55, 77","28, 39"
+NCS,Prospect Heights,"55 South Wolf Road
+Prospect Heights, Illinois 60070",https://goo.gl/maps/nqpvkhvwMAM2,-87.9078890154667,42.0923303486531,"Prospect Heights, Mount Prospect",Cook,2,1,2,2.0,54,27,57,29
+NCS,Wheeling,"400 Town Street
+Wheeling, Illinois 60090",https://goo.gl/maps/m8u5VMPvDEK2,-87.9271670284929,42.1365219408623,Wheeling,Cook,3,1,3,2.0,59,30,"54, 57","27, 29"
+NCS,Buffalo Grove,"825 Commerce Ct.
+Buffalo Grove, Illinois 60089",https://goo.gl/maps/c7cnSugWzs22,-87.9414473302585,42.1691085930385,Buffalo Grove,Lake,4,2,4,4.0,59,30,"51, 54, 57","26, 27, 29"
 NCS,Prairie View,"2701 Main Street
-Vernon Township, Illinois 60069",https://goo.gl/maps/kkJ7WuX2E5u,-87.95567471,42.19809051,unincorporated,Lake,2,0,59,30,,,0
+Vernon Township, Illinois 60069",https://goo.gl/maps/kkJ7WuX2E5u,-87.9556747113871,42.1980905142817,unincorporated,Lake,1,0,1,0.0,59,30,,
+NCS,Vernon Hills,"75 East Rt 45
+Vernon Hills, Illinois 60061",https://goo.gl/maps/mSZAauio9ck,-87.9647390690249,42.2155005474318,Vernon Hills,Lake,3,1,4,2.333333333333333,59,30,"51, 52, 62","26, 31"
+NCS,Mundelein,"205 N. Archer Ave.
+Mundelein, Illinois 60060",https://goo.gl/maps/FMm29NPVV3C2,-87.9978398484801,42.2668858462065,Mundelein,Lake,3,1,3,2.0,59,30,"52, 62","26, 31"
 NCS,Round Lake Beach,"680 East Mallard Creek Dr.
-Round Lake Beach, Illinois 60073",https://goo.gl/maps/ie3D1pJKEP82,-88.0653506,42.38513729,Round Lake Beach,Lake,2,0,62,31,,,0
+Round Lake Beach, Illinois 60073",https://goo.gl/maps/ie3D1pJKEP82,-88.0653505974941,42.3851372908518,Round Lake Beach,Lake,1,0,1,0.0,62,31,,
+NCS,Lake Villa,"129 Railroad Ave.
+Lake Villa, Illinois 60046",https://goo.gl/maps/GmuMe32Z8D12,-88.0792728517955,42.4175488400126,Lake Villa,Lake,2,1,3,2.5,64,32,"61, 62",31
+NCS,Antioch,"305 Depot Street
+Antioch, Illinois 60002",https://goo.gl/maps/BRatSF3nmk52,-88.0923444796178,42.4814587051402,Antioch,Lake,2,1,2,2.0,64,32,61,31
 "UP-N, UP-NW, UP-W",Ogilvie Transportation Center,"500 W. Madison St.
-Chicago, Illinois 60606",https://goo.gl/maps/Duvpv5ysrRx,-87.64065024,41.88283497,Chicago,Cook,2,0,9,5,,,0
+Chicago, Illinois 60606",https://goo.gl/maps/Duvpv5ysrRx,-87.640650235482,41.8828349733902,Chicago,Cook,1,0,1,0.0,9,5,,
 RID,LaSalle Street Station,"414 S. LaSalle Street
-Chicago, Illinois 60605",https://goo.gl/maps/NX4P6V4yCpP2,-87.63220439,41.87623737,Chicago,Cook,2,0,6,3,,,0
+Chicago, Illinois 60605",https://goo.gl/maps/NX4P6V4yCpP2,-87.6322043869015,41.8762373719436,Chicago,Cook,1,0,1,0.0,6,3,,
 BNSF,Halsted Street,"16th and Halsted St.
-Chicago, Illinois 60607",https://goo.gl/maps/c8nKhvwpbxm,-87.64727949,41.86033987,Chicago,Cook,2,0,9,5,,,0
+Chicago, Illinois 60607",https://goo.gl/maps/c8nKhvwpbxm,-87.6472794938905,41.8603398690937,Chicago,Cook,1,0,1,0.0,9,5,,
 BNSF,Western Avenue,"18th and Western Ave.
-Chicago, Illinois 60608",https://goo.gl/maps/s8bsqGuQUvH2,-87.68545366,41.85768771,Chicago,Cook,2,0,24,12,,,0
+Chicago, Illinois 60608",https://goo.gl/maps/s8bsqGuQUvH2,-87.6854536649699,41.8576877129566,Chicago,Cook,1,0,1,0.0,24,12,,
+BNSF,Cicero,"26th and Cicero
+Cicero, Illinois 60804",https://goo.gl/maps/xBLYdJVepeN2,-87.7451556605969,41.8442519943525,Cicero,Cook,4,1,4,2.0,2,1,"8, 21, 23","4, 11, 12"
+BNSF,Berwyn,"6801 Windsor Ave.
+Berwyn, Illinois 60402",https://goo.gl/maps/6yHSComWNzB2,-87.7935193846041,41.833311737162,Berwyn,Cook,3,1,3,2.0,2,1,"8, 21","4, 11"
+BNSF,Harlem Avenue,"7135 Windsor Ave.
+Berwyn, Illinois 60402",https://goo.gl/maps/kwbUwrpCfTk,-87.801949207714,41.8314224289903,"Berwyn, Riverside",Cook,5,1,5,2.0,2,1,"8, 21, 2, 21","4, 11, 1, 11"
+BNSF,Riverside,"90 Bloomingbank Road
+Riverside, Illinois 60546",https://goo.gl/maps/zK6CdLLgH2J2,-87.8202214779182,41.827328104882,Riverside,Cook,2,0,2,0.0,2,1,21,11
+BNSF,Hollywood (Zoo Stop),"Golf Road and Hollywood Ave.
+Brookfield, Illinois 60513",https://goo.gl/maps/TT2SQ1J7ues,-87.8337290255655,41.8242850876124,Brookfield,Cook,3,1,3,2.0,2,1,"8, 21","4, 11"
+BNSF,Brookfield,"8858 Burlington Ave.
+Brookfield, Illinois 60513",https://goo.gl/maps/EG9c3d1kmPP2,-87.8432387103623,41.8221382521394,Brookfield,Cook,3,1,3,2.0,2,1,"8, 21","4, 11"
+BNSF,Congress Park,"1/2 mile West of Maple St. on Burlington Ave.
+Brookfield, Illinois 60513",https://goo.gl/maps/XwHV9RfcJaT2,-87.8575708418094,41.8189168012659,Brookfield,Cook,3,1,3,2.0,2,1,"8, 21","4, 11"
+BNSF,LaGrange Stone Ave.,"701 W. Burlington Ave
+LaGrange, Illinois 60525",https://goo.gl/maps/R8eFckcBK7q,-87.8783825818474,41.8142329135666,LaGrange,Cook,3,1,4,2.333333333333333,8,4,"2, 7, 21","1, 11"
+BNSF,LaGrange Road,"25 W. Burlington Rd.
+LaGrange, Illinois 60525",https://goo.gl/maps/UHsnSKkh3H42,-87.870972773544,41.8158994498574,LaGrange,Cook,3,1,4,2.333333333333333,8,4,"2, 7, 21","1, 11"
+BNSF,Western Springs,"914 Burlington Ave.
+Western Springs, Illinois 60558",https://goo.gl/maps/PK8Txikxmk72,-87.9012118587644,41.8090840398514,Western Springs,Cook,3,3,4,7.0,82,41,"7, 8, 45","4, 23"
+BNSF,Highlands,"1/4 mile North of the Intersection of County Line Rd. and 47th St.
+Hinsdale, Illinois 60521",https://goo.gl/maps/Ecma5hAYfk32,-87.9183249429694,41.8052275917278,Hinsdale,DuPage,3,3,3,6.0,82,41,"7, 45","4, 23"
+BNSF,Hinsdale,"21 E Hinsdale Ave.
+Hinsdale, Illinois 60521",https://goo.gl/maps/YqyQ8T9BTSF2,-87.9282729353062,41.8029809268818,Hinsdale,DuPage,3,3,3,6.0,45,23,"7, 82","4, 41"
+BNSF,West Hinsdale,"Hinsdale Ave. and Stough St.
+Hinsdale, Illinois 60521",https://goo.gl/maps/JaouvLTyarj,-87.9454738933037,41.7990889156097,Hinsdale,DuPage,3,3,3,6.0,45,23,"7, 82","4, 41"
+BNSF,Clarendon Hills,"1 South Prospect Ave
+Clarendon Hills, Illinois 60514",https://goo.gl/maps/pqmxg7ujTQC2,-87.9540512252363,41.7971500079721,Clarendon Hills,DuPage,1,1,1,2.0,45,23,,
+BNSF,Westmont,"1 West Quincy
+Westmont, Illinois 60559",https://goo.gl/maps/yEruzz6mxyG2,-87.9763716478046,41.7956039842199,Westmont,DuPage,3,3,3,6.0,45,23,"7, 81","4, 41"
+BNSF,Fairview Avenue,"Fairview Ave. and Burlington Ave.
+Downers Groove, Illinois 60515",https://goo.gl/maps/ppgVyPS44WK2,-87.9940029658708,41.7955634292519,Downers Grove,DuPage,3,2,4,4.666666666666666,81,41,"42, 45, 82","21, 23"
+BNSF,Downers Grove Main St.,"600 Main St.
+Evanston, Illinois 60202",https://goo.gl/maps/mcjT8UqFE732,-88.0098730368364,41.7955344093936,Downers Grove,DuPage,3,2,4,4.666666666666666,81,41,"42, 45, 82","21, 23"
+BNSF,Belmont,"5000 Belmont Road
+Downers Grove, Illinois 60515",https://goo.gl/maps/naP77iVWvfq,-88.0381182066088,41.7954643523962,Downers Grove,DuPage,3,2,4,4.666666666666666,81,41,"42, 45, 82","21, 23"
+BNSF,Lisle,"1000 Front Street
+Lisle, Illinois 60532",https://goo.gl/maps/5635fmEsKez,-88.0719183923273,41.7979475035926,Lisle,DuPage,3,2,3,4.0,42,21,"47, 81","24, 41"
+BNSF,Naperville,"105 E. 4th Ave.
+Naperville, Illinois 60540",https://goo.gl/maps/eRPbyWphb4K2,-88.1455602191228,41.7797686067828,Naperville,DuPage,7,3,8,6.428571428571429,41,21,"42, 47, 49, 81, 84, 85, 97","24, 25, 41, 42, 43, 49"
+BNSF,Route 59,"1090 N. Route 59
+Aurora, Illinois 60504",https://goo.gl/maps/Q5PwqmEMRBp,-88.2087429839738,41.7780679832525,"Aurora, Naperville",DuPage,11,3,14,6.818181818181818,84,42,"41, 49, 50, 83, 97, 41, 42, 47, 49, 81, 84, 85, 97","21, 25, 49, 21, 24, 25, 41, 42, 43, 49"
+BNSF,Aurora,"233 N. Broadway
+Aurora, Illinois 60505",https://goo.gl/maps/FHV1MX466Ts,-88.3091031609533,41.7594713000295,Aurora,Kane,4,1,6,2.5,50,25,"41, 49, 83, 84, 97","21, 42, 49"
+UP-W,Lombard,"20 S Main St.
+Lombard, Illinois 60148",https://goo.gl/maps/i8s9q5mm66C2,-88.0190341820015,41.8863649894495,Lombard,DuPage,2,1,3,2.5,42,21,"45, 46",23
+UP-W,Villa Park,"349 N Ardmore Ave.
+Villa Park, Illinois 60181",https://goo.gl/maps/7HR6jpgaQUR2,-87.9774048316431,41.896398928146,Villa Park,DuPage,2,1,3,2.5,46,23,"42, 45",21
+UP-W,Bellwood,"105 Frederick Ave.
+Bellwood, Illinois 60104",https://goo.gl/maps/AEaQbQM1kpS2,-87.8826752505779,41.8914315147784,Bellwood,Cook,1,1,1,2.0,7,4,,
 UP-W,Kedzie,"Kedzie Ave. and Carroll Ave.
-Chicago, Illinois 60612",https://goo.gl/maps/S1DZSAeQyWr,-87.70705297,41.88828637,Chicago,Cook,2,0,10,5,,,0
+Chicago, Illinois 60612",https://goo.gl/maps/S1DZSAeQyWr,-87.7070529650936,41.8882863738223,Chicago,Cook,1,0,1,0.0,10,5,,
+HC,Summit,"Center St. and Hanover Ave.
+Summit, Illinois 60501",https://goo.gl/maps/1rmPzFFPwsA2,-87.8097034183605,41.7950232070544,Summit,Cook,2,0,4,0.0,21,11,"1, 2, 22",1
+HC,Willow Springs,"87th St. and Archer Ave.
+Willow Springs, Illinois 60480",https://goo.gl/maps/quK4prboxy92,-87.8783414004585,41.733396899653,Willow Springs,Cook,2,1,2,2.0,82,41,36,18
+HC,Lemont,"101 Main St.
+Lemont, Illinois 60439",https://goo.gl/maps/me9nUSUVQpk,-88.002569399555,41.6737927066447,Lemont,Cook,3,1,3,2.0,82,41,"37, 85","19, 43"
+HC,Lockport,"13th St. and State St.
+Lockport, Illinois 60441",https://goo.gl/maps/2J1NzBYVBq12,-88.0604605278052,41.5847874877279,Lockport,Will,2,0,2,0.0,85,43,37,19
+"RID, HC",Joliet,"4 N. Michigan
+Joliet, Illinois 60432",https://goo.gl/maps/5PvJBPD7s9s,-88.0791773264387,41.524244976842,Joliet,Will,5,3,7,7.2,86,43,"37, 75, 80, 85, 97, 98","19, 38, 40, 49"
+RID,New Lenox,"300 N. Church St.
+New Lenox, Illinois 60451",https://goo.gl/maps/C6Ycev66C7o,-87.9652245762409,41.5145363537971,New Lenox,Will,3,1,3,2.0,37,19,"80, 86","40, 43"
+RID,Mokena,"Mokena St. and Front St.
+Mokena, Illinois 60448",https://goo.gl/maps/HXZorKLB4kq,-87.8867436958992,41.5310184503589,Mokena,Will,2,1,3,2.5,37,19,"38, 80",40
+RID,Hickory Creek,"9430 Hickory Creek Dr.
+Mokena, Illinois 60448",https://goo.gl/maps/LGeKPTbuwyH2,-87.8457050994782,41.5487903443989,Mokena,Will,2,1,3,2.5,37,19,"38, 80",40
+RID,80th Avenue/Tinley Park,"18001 S. 80th Ave.
+Tinley Park, Illinois 60477",https://goo.gl/maps/SXJB58yvXin,-87.8095468516458,41.5644393170582,Tinley Park,Cook,3,0,5,0.0,38,19,"27, 28, 30, 37","14, 15"
+RID,Oak Forest,"4850 W.159th St.
+Oak Forest, Illinois 60452",https://goo.gl/maps/sGa25mmGzHU2,-87.7386164427726,41.6043746684275,Oak Forest,Cook,3,0,4,0.0,30,15,"27, 28, 38","14, 19"
+RID,Midlothian,"3750 W. 147th St.
+Midlothian, Illinois 60445",https://goo.gl/maps/BAtmdWycWbB2,-87.7122015799207,41.6262316930771,Midlothian,Cook,2,0,3,0.0,30,15,"27, 28",14
+RID,Robbins,"139th St. and Utica Ave.
+Robbins, Illinois 60472",https://goo.gl/maps/Aew7ywSL9kA2,-87.694537030518,41.6408525994101,Robbins,Cook,1,0,2,0.0,28,14,27,
+RID/RID-B,Vermont St. Blue Island,"2300 W. Grove St.
+Blue Island, Illinois 60406",https://goo.gl/maps/nd6Ja3U8sFm,-87.6775758957432,41.6547085514023,Blue Island,Cook,2,0,3,0.0,28,14,"27, 30",15
+MED-BI,Blue Island,"Vermont St. near Irving St.
+Blue Island, Illinois 60406",https://goo.gl/maps/t6HaszfGfGz,-87.6759058654712,41.6560063911623,Blue Island,Cook,2,0,3,0.0,28,14,"27, 30",15
+MED-BI,Burr Oak,"Burr Oak Ave. near Lincoln St.
+Blue Island, Illinois 60406",https://goo.gl/maps/MWWBnTfhJ9t,-87.6688047164768,41.6623395181322,"Blue Island, Calumet Park",Cook,3,0,5,0.0,28,14,"27, 30, 27, 28","15, 14"
+RID-B,Prairie Street,"2100 W. Prairie St.
+Blue Island, Illinois 60406",https://goo.gl/maps/SUexzmLrtL22,-87.6750523844615,41.662408120845,Blue Island,Cook,2,0,3,0.0,28,14,"27, 30",15
+RID-B,123rd Street,"2120 W. 123rd St.
+Blue Island, Illinois 60406",https://goo.gl/maps/DxUkrRMaCey,-87.6735839435043,41.6703463659598,Blue Island,Cook,2,0,3,0.0,28,14,"27, 30",15
+RID-B,119th Street,"2040 W. 119th St.
+Blue Island, Illinois 60406",https://goo.gl/maps/s8iRDP6j4pJ2,-87.672482898459,41.6765757821268,"Blue Island, Chicago",Cook,2,0,3,0.0,28,14,"27, 30",15
+MED-BI,Ashland Avenue,"Ashland Ave. near 124th St.
+Calumet Park, Illinois 60827",https://goo.gl/maps/qHurM98o5Mt,-87.6606393523535,41.6693892050766,"Calumet Park, Chicago",Cook,1,0,2,0.0,28,14,27,
 MED-BI,Racine Avenue,"Racine Ave., South of 120th St.
-Chicago, Illinois 60643",https://goo.gl/maps/UXWproiUn342,-87.65196809,41.6741001,Chicago,Cook,2,0,28,14,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/UXWproiUn342,-87.6519680903612,41.6741001019285,Chicago,Cook,1,0,1,0.0,28,14,,
 MED-BI,West Pullman,"Halsted St., South of 120th St.
-Chicago, Illinois 60628",https://goo.gl/maps/wVMRBqWxX172,-87.64229773,41.67420192,Chicago,Cook,2,0,28,14,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/wVMRBqWxX172,-87.6422977293609,41.6742019239761,Chicago,Cook,1,0,1,0.0,28,14,,
 MED-BI,Stewart Ridge,"Stewart Ave., South of 120th Place
-Chicago, Illinois 60628",https://goo.gl/maps/YPRM8aEHZ6E2,-87.63143726,41.67431829,Chicago,Cook,2,0,28,14,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/YPRM8aEHZ6E2,-87.6314372642905,41.674318292083,Chicago,Cook,1,0,1,0.0,28,14,,
 MED-BI,State Street,"State St., South of 120th Place
-Chicago, Illinois 60628",https://goo.gl/maps/6v1KvebWB742,-87.62207678,41.67442083,Chicago,Cook,2,0,29,15,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/6v1KvebWB742,-87.6220767809582,41.6744208320809,Chicago,Cook,1,0,1,0.0,29,15,,
 RID-B,115th St. Morgan Park,"1982 W 115th St.
-Chicago, Illinois 60643",https://goo.gl/maps/v53BUnZ63tD2,-87.671456,41.68503161,Chicago,Cook,2,0,27,14,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/v53BUnZ63tD2,-87.6714559966989,41.6850316087361,Chicago,Cook,1,0,1,0.0,27,14,,
 RID-B,111th St. Morgan Park,"11046 S. Hale Ave.
-Chicago, Illinois 60643",https://goo.gl/maps/AHLNqWWPQUL2,-87.67053348,41.69267613,Chicago,Cook,2,0,35,18,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/AHLNqWWPQUL2,-87.6705334757692,41.6926761308023,Chicago,Cook,1,0,1,0.0,35,18,,
 RID-B,107th St. Beverly Hills,"1901 W. 107th St.
-Chicago, Illinois 60643",https://goo.gl/maps/56ZHaZNAqmm,-87.66975631,41.69902173,Chicago,Cook,2,0,35,18,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/56ZHaZNAqmm,-87.6697563104682,41.6990217282967,Chicago,Cook,1,0,1,0.0,35,18,,
 RID-B,103rd St. Beverly Hills,"10301 S. Walden Pkwy.
-Chicago, Illinois 60643",https://goo.gl/maps/FinbuCwQcBo,-87.66888369,41.70622437,Chicago,Cook,2,0,35,18,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/FinbuCwQcBo,-87.668883692707,41.7062243650815,Chicago,Cook,1,0,1,0.0,35,18,,
 RID,103rd St. Washington Hts,"10335 S. Vincennes Ave.
-Chicago, Illinois 60643",https://goo.gl/maps/pq8QVqgeZ552,-87.65613805,41.70564206,Chicago,Cook,2,0,27,14,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/pq8QVqgeZ552,-87.6561380510034,41.7056420622325,Chicago,Cook,1,0,1,0.0,27,14,,
 RID-B,99th St. Beverly Hills,"9901 S. Walden Pkwy.
-Chicago, Illinois 60643",https://goo.gl/maps/mpzdUJSTqPv,-87.66731976,41.71374311,Chicago,Cook,2,0,35,18,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/mpzdUJSTqPv,-87.6673197560908,41.7137431122778,Chicago,Cook,1,0,1,0.0,35,18,,
 RID,95th St. Longwood,"9501 S. Vincennes Ave.
-Chicago, Illinois 60643",https://goo.gl/maps/HK2tpAx5pCQ2,-87.65044776,41.720944,Chicago,Cook,2,0,27,14,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/HK2tpAx5pCQ2,-87.6504477635852,41.720943999322,Chicago,Cook,1,0,1,0.0,27,14,,
 RID-B,95th St. Beverly Hills,"1766 W. 95th St.
-Chicago, Illinois 60643",https://goo.gl/maps/xrWymfTmHq82,-87.6675056,41.72147407,Chicago,Cook,2,0,36,18,,,0
+Chicago, Illinois 60643",https://goo.gl/maps/xrWymfTmHq82,-87.6675055992927,41.7214740726052,Chicago,Cook,1,0,1,0.0,36,18,,
 RID-B,91st St. Beverly Hills,"9105 S. Prospect Sq.
-Chicago, Illinois 60620",https://goo.gl/maps/mU5zrXENHKq,-87.66717382,41.72798229,Chicago,Cook,2,0,36,18,,,0
+Chicago, Illinois 60620",https://goo.gl/maps/mU5zrXENHKq,-87.6671738214341,41.7279822867877,Chicago,Cook,1,0,1,0.0,36,18,,
 RID-B,Brainerd,"8901 S. Loomis Blvd.
-Chicago, Illinois 60620",https://goo.gl/maps/PG9JwExUmcC2,-87.65896816,41.73222623,Chicago,Cook,2,0,35,18,,,0
+Chicago, Illinois 60620",https://goo.gl/maps/PG9JwExUmcC2,-87.6589681622674,41.7322262289164,Chicago,Cook,1,0,1,0.0,35,18,,
 RID,Gresham,"820 W. 87th St.
-Chicago, Illinois 60620",https://goo.gl/maps/ky7n7GorhWz,-87.64452384,41.73698753,Chicago,Cook,2,0,27,14,,,0
+Chicago, Illinois 60620",https://goo.gl/maps/ky7n7GorhWz,-87.6445238389976,41.7369875314732,Chicago,Cook,1,0,1,0.0,27,14,,
 SWS,Wrightwood,"79th St. and West Columbus Ave.
-Chicago, Illinois 60652",https://goo.gl/maps/N9rjnWcXx4A2,-87.70349082,41.74890997,Chicago,Cook,2,0,32,16,,,0
+Chicago, Illinois 60652",https://goo.gl/maps/N9rjnWcXx4A2,-87.703490815682,41.7489099666534,Chicago,Cook,1,0,1,0.0,32,16,,
 SWS,Ashburn,"83rd St. and Central Park Ave.
-Chicago, Illinois 60652",https://goo.gl/maps/aQ2VVoSe1m22,-87.71245719,41.74188972,Chicago,Cook,2,0,31,16,,,0
+Chicago, Illinois 60652",https://goo.gl/maps/aQ2VVoSe1m22,-87.7124571932374,41.7418897239263,Chicago,Cook,1,0,1,0.0,31,16,,
+SWS,Oak Lawn Patriot Station,"9525 S. Tulley Ave.
+Oak Lawn, Illinois 60453",https://goo.gl/maps/GHbqU9yufLF2,-87.7487025492514,41.7195698131387,Oak Lawn,Cook,2,0,4,0.0,36,18,"31, 32, 35",16
 SWS,Chicago Ridge,"103rd St. and Ridgeland Ave.
-Chicago Ridge, Illinois 60415",https://goo.gl/maps/TLnPgR9ep792,-87.78058879,41.70330825,Chicago Ridge,Cook,2,0,36,18,,,0
+Chicago Ridge, Illinois 60415",https://goo.gl/maps/TLnPgR9ep792,-87.7805887943298,41.7033082479376,Chicago Ridge,Cook,1,0,1,0.0,36,18,,
+SWS,Worth,"110th St. and Depot Rd.
+Worth, Illinois 60482",https://goo.gl/maps/U8KnRPRnhHq,-87.7960018619073,41.69144444193,Worth,Cook,1,0,2,0.0,36,18,35,
+SWS,Palos Park,"123rd St. and 82nd Ave.
+Palos Park, Illinois 60464",https://goo.gl/maps/1Vfd1ggdvTq,-87.8210259909091,41.6683459112649,Palos Park,Cook,2,1,3,2.5,35,18,"36, 82",41
+SWS,Orland Park 143rd St.,"143rd St. and Southwest Hwy.
+Orland Park, Illinois 60462",https://goo.gl/maps/D2igE3Raiir,-87.8582843262683,41.6318157259722,Orland Park,Cook,4,1,5,2.25,35,18,"27, 28, 37, 82","14, 19, 41"
+SWS,Orland Park 153rd St.,"10401 W. 153rd Street
+Orland Park, Illinois 60462",https://goo.gl/maps/6rfWK5FTXAG2,-87.873282157806,41.6112463228618,Orland Park,Cook,4,1,5,2.25,27,14,"28, 35, 37, 82","18, 19, 41"
 MED,Millennium Station,"151 N. Michigan Ave.
-Chicago, Illinois 60602",https://goo.gl/maps/unchVMc94E12,-87.6232048,41.88366965,Chicago,Cook,2,0,5,3,,,0
+Chicago, Illinois 60602",https://goo.gl/maps/unchVMc94E12,-87.6232047988763,41.8836696507319,Chicago,Cook,1,0,1,0.0,5,3,,
 MED,Van Buren Street,"132 E. Van Buren
-Chicago, Illinois 60605",https://goo.gl/maps/UY1nyvgtJ1J2,-87.62301694,41.87711331,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60605",https://goo.gl/maps/UY1nyvgtJ1J2,-87.6230169423857,41.8771133108401,Chicago,Cook,1,0,1,0.0,26,13,,
 MED,Museum Campus/11th St,"Michigan Ave. at 11th St.
-Chicago, Illinois 60605",https://goo.gl/maps/K95VfzkDsew,-87.62154147,41.86845815,Chicago,Cook,2,0,5,3,,,0
+Chicago, Illinois 60605",https://goo.gl/maps/K95VfzkDsew,-87.6215414677375,41.8684581536819,Chicago,Cook,1,0,1,0.0,5,3,,
 MED,18th St.,"18th St., near Calumet Ave.
-Chicago, Illinois 60601",https://goo.gl/maps/veu4Fajeq942,-87.61803341,41.85791822,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60601",https://goo.gl/maps/veu4Fajeq942,-87.6180334143448,41.8579182179574,Chicago,Cook,1,0,1,0.0,26,13,,
 MED,McCormick Place,"23rd St. between King Dr. and Lake Shore Dr.
-Chicago, Illinois 60659",https://goo.gl/maps/iVQ2RDc2mGv,-87.61622715,41.85139154,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60659",https://goo.gl/maps/iVQ2RDc2mGv,-87.6162271495887,41.8513915422894,Chicago,Cook,1,0,1,0.0,26,13,,
 MED,47th St.  Kenwood,"47th St. near Lake Park Ave.
-Chicago, Illinois 60653",https://goo.gl/maps/kYbPw2aY27R2,-87.59126184,41.80954145,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60653",https://goo.gl/maps/kYbPw2aY27R2,-87.5912618389901,41.8095414536315,Chicago,Cook,1,0,1,0.0,25,13,,
 MED,53rd St. Hyde Park,"51st to 53rd St. at Lake Park Ave.
-Chicago, Illinois 60637",https://goo.gl/maps/gfcq1ckuUrm,-87.58700931,41.79971137,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60637",https://goo.gl/maps/gfcq1ckuUrm,-87.5870093073544,41.7997113737213,Chicago,Cook,1,0,1,0.0,25,13,,
 MED,55th-56th-57th St.,"55th to 57th St., at Lake Park Ave.
-Chicago, Illinois 60637",https://goo.gl/maps/LhKhCv3H3cE2,-87.58764077,41.79327233,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60637",https://goo.gl/maps/LhKhCv3H3cE2,-87.5876407721187,41.7932723276999,Chicago,Cook,1,0,1,0.0,25,13,,
 MED,59th St. Univ. of Chicago,"59th St. and Harper Ave.
-Chicago, Illinois 60637",https://goo.gl/maps/mCGLC59trqn,-87.58894623,41.78765184,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60637",https://goo.gl/maps/mCGLC59trqn,-87.588946227824,41.7876518392481,Chicago,Cook,1,0,1,0.0,25,13,,
 MED,63rd St.,"63rd St. and Dorchester Ave.
-Chicago, Illinois 60637",https://goo.gl/maps/dEXihpRXHXx,-87.59069928,41.7798627,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60637",https://goo.gl/maps/dEXihpRXHXx,-87.590699284346,41.7798627032699,Chicago,Cook,1,0,1,0.0,26,13,,
 MED,75th St. Grand Crossing,"75th St. and South Chicago Ave.
-Chicago, Illinois 60619",https://goo.gl/maps/EVgAFVDFLvM2,-87.59543696,41.7589777,Chicago,Cook,2,0,5,3,,,0
+Chicago, Illinois 60619",https://goo.gl/maps/EVgAFVDFLvM2,-87.5954369626682,41.7589776985787,Chicago,Cook,1,0,1,0.0,5,3,,
 MED-SC,Bryn Mawr,"71st St. at Jeffery Blvd.
-Chicago, Illinois 60649",https://goo.gl/maps/fd9osrwpq3L2,-87.5771461,41.76615436,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60649",https://goo.gl/maps/fd9osrwpq3L2,-87.5771461023425,41.7661543648642,Chicago,Cook,1,0,1,0.0,26,13,,
 MED-SC,Stony Island,"71st St. at Stony Island Ave.
-Chicago, Illinois 60601",https://goo.gl/maps/mBYhqxhBAsn,-87.58695251,41.76606655,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60601",https://goo.gl/maps/mBYhqxhBAsn,-87.5869525103808,41.7660665490314,Chicago,Cook,1,0,1,0.0,26,13,,
 MED-SC,South Shore,"71st St. near Yates Blvd. and South Shore Dr.
-Chicago, Illinois 60649",https://goo.gl/maps/aFkAtpxkpNP2,-87.56566863,41.76517991,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60649",https://goo.gl/maps/aFkAtpxkpNP2,-87.5656686265243,41.7651799065461,Chicago,Cook,1,0,1,0.0,25,13,,
 MED-SC,Windsor Park,"75th St. at Exchange Ave.
-Chicago, Illinois 60649",https://goo.gl/maps/g3KeXx5KocB2,-87.55945575,41.75844588,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60649",https://goo.gl/maps/g3KeXx5KocB2,-87.5594557480896,41.7584458843587,Chicago,Cook,1,0,1,0.0,25,13,,
 MED-SC,79th St. Cheltenham,"79th St. at Exchange Ave.
-Chicago, Illinois 60649",https://goo.gl/maps/hrrVYss9dQ32,-87.55267006,41.75215289,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60649",https://goo.gl/maps/hrrVYss9dQ32,-87.5526700629749,41.7521528888879,Chicago,Cook,1,0,1,0.0,25,13,,
 MED-SC,83rd St.,"83rd St. at Exchange Ave.
-Chicago, Illinois 60617",https://goo.gl/maps/rfnUCbPsJfv,-87.55157137,41.74537996,Chicago,Cook,2,0,26,13,,,0
+Chicago, Illinois 60617",https://goo.gl/maps/rfnUCbPsJfv,-87.5515713676886,41.7453799558415,Chicago,Cook,1,0,1,0.0,26,13,,
 MED-SC,87th St.,"87th St., 1 block East of Commercial Ave.
-Chicago, Illinois 60617",https://goo.gl/maps/b8Gpbx9zc1r,-87.54829486,41.73818812,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60617",https://goo.gl/maps/b8Gpbx9zc1r,-87.5482948560987,41.7381881234327,Chicago,Cook,1,0,1,0.0,25,13,,
 MED-SC,South Chicago 93rd St.,"93rd St. near Baltimore St.
-Chicago, Illinois 60617",https://goo.gl/maps/A8o3oWPJuP72,-87.54778535,41.72696347,Chicago,Cook,2,0,25,13,,,0
+Chicago, Illinois 60617",https://goo.gl/maps/A8o3oWPJuP72,-87.5477853497169,41.7269634725796,Chicago,Cook,1,0,1,0.0,25,13,,
 MED,79th St. Chatham,"79th St. near Greenwood St.
-Chicago, Illinois 60619",https://goo.gl/maps/2fQ4EanbGXB2,-87.59728448,41.75085175,Chicago,Cook,2,0,33,17,,,0
+Chicago, Illinois 60619",https://goo.gl/maps/2fQ4EanbGXB2,-87.5972844761484,41.7508517538598,Chicago,Cook,1,0,1,0.0,33,17,,
 MED,83rd St. Avalon Park,"83rd St. near Ellis St.
-Chicago, Illinois 60619",https://goo.gl/maps/ktL93Kr75zz,-87.59879287,41.74422646,Chicago,Cook,2,0,33,17,,,0
+Chicago, Illinois 60619",https://goo.gl/maps/ktL93Kr75zz,-87.5987928693412,41.7442264598849,Chicago,Cook,1,0,1,0.0,33,17,,
 MED,87th St. Woodruff,"87th St. and Dauphin Ave.
-Chicago, Illinois 60619",https://goo.gl/maps/VivkRYL5Ris,-87.6004457,41.73696813,Chicago,Cook,2,0,33,17,,,0
+Chicago, Illinois 60619",https://goo.gl/maps/VivkRYL5Ris,-87.600445700271,41.7369681280583,Chicago,Cook,1,0,1,0.0,33,17,,
 MED,91st St. Chesterfield,"91st St. and Dauphin Ave.
-Chicago, Illinois 60619",https://goo.gl/maps/qY19Po1f4R32,-87.60209719,41.72973574,Chicago,Cook,2,0,33,17,,,0
+Chicago, Illinois 60619",https://goo.gl/maps/qY19Po1f4R32,-87.6020971919437,41.7297357396417,Chicago,Cook,1,0,1,0.0,33,17,,
 MED,95th St. Chicago State Univ.,"95th St. and Cottage Grove Ave.
-Chicago, Illinois 60619",https://goo.gl/maps/yCvKLD1Qb852,-87.60393783,41.72176289,Chicago,Cook,2,0,34,17,,,0
+Chicago, Illinois 60619",https://goo.gl/maps/yCvKLD1Qb852,-87.603937830348,41.7217628894147,Chicago,Cook,1,0,1,0.0,34,17,,
 MED,103rd St. Rosemoor,"103th St. and Cottage Grove Ave.
-Chicago, Illinois 60628",https://goo.gl/maps/4dFe7FWgqBx,-87.60730432,41.70698272,Chicago,Cook,2,0,34,17,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/4dFe7FWgqBx,-87.607304321082,41.706982721531,Chicago,Cook,1,0,1,0.0,34,17,,
 MED,107th St.,"107th St. and Cottage Grove Ave.
-Chicago, Illinois 60628",https://goo.gl/maps/q9wN8xLXpg52,-87.60899693,41.69960749,Chicago,Cook,2,0,34,17,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/q9wN8xLXpg52,-87.6089969279201,41.6996074889346,Chicago,Cook,1,0,1,0.0,34,17,,
 MED,111th St. Pullman,"111th St. and Cottage Grove Ave.
-Chicago, Illinois 60628",https://goo.gl/maps/f6mPsbVvZ5U2,-87.61057434,41.69272229,Chicago,Cook,2,0,34,17,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/f6mPsbVvZ5U2,-87.6105743399516,41.6927222927192,Chicago,Cook,1,0,1,0.0,34,17,,
 MED,115th St. Kensington,"115th St. and Cottage Grove Ave.
-Chicago, Illinois 60628",https://goo.gl/maps/ay3XSCeRQi22,-87.61214743,41.68571945,Chicago,Cook,2,0,34,17,,,0
+Chicago, Illinois 60628",https://goo.gl/maps/ay3XSCeRQi22,-87.6121474328754,41.6857194452858,Chicago,Cook,1,0,1,0.0,34,17,,
+MED,Riverdale,"137th St. and Illinois St.
+Riverdale, Illinois 60827",https://goo.gl/maps/2TnKnUNbCWp,-87.623271920573,41.6464827284373,Riverdale,Cook,2,0,3,0.0,28,14,"29, 30",15
+MED,Ivanhoe,"144th St. and Tracy St.
+Riverdale, Illinois 60827",https://goo.gl/maps/XqBKasy9B1s,-87.6301396091701,41.6336707350293,Riverdale,Cook,2,0,3,0.0,28,14,"29, 30",15
+MED,147th St. Sibley Blvd.,"147th St. and Clinton St.
+Harvey, Illinois 60426",https://goo.gl/maps/1PXDcyUQgHS2,-87.6359670063529,41.6226985840087,Harvey,Cook,2,0,2,0.0,30,15,28,14
+MED,Harvey,"Park Ave. and 154th St.
+Harvey, Illinois 60429",https://goo.gl/maps/58TJyBgvegS2,-87.6436900579758,41.6084339297849,Harvey,Cook,2,0,2,0.0,30,15,28,14
 MED,Hazel Crest,"Park Ave. and 170th St.
-Hazel Crest , Illinois 60429",https://goo.gl/maps/6Czjexteyt62,-87.65842883,41.58082753,"Hazel Crest, East Hazel Crest",Cook,2,0,30,15,,,0
+Hazel Crest , Illinois 60429",https://goo.gl/maps/6Czjexteyt62,-87.6584288256785,41.5808275311966,"Hazel Crest, East Hazel Crest",Cook,1,0,1,0.0,30,15,,
+MED,Calumet,"Wood St., South of 174th St.
+East Hazel Crest, Illinois 60429",https://goo.gl/maps/8EeVhDD3zn92,-87.6626651396146,41.5728879283662,"East Hazel Crest, Homewood",Cook,3,1,4,2.333333333333333,30,15,"29, 38, 80","19, 40"
+MED,Homewood,"Ridge Rd. at Harwood Ave.
+Homewood, Illinois 60430",https://goo.gl/maps/SNt2M9kPScz,-87.6681455438966,41.5626892422101,Homewood,Cook,3,1,4,2.333333333333333,30,15,"29, 38, 80","19, 40"
+MED,Flossmoor,"Flossmoor Rd.and Sterling Ave.
+Flossmoor, Illinois 60422",https://goo.gl/maps/DuDr4fK4Ka52,-87.6784100795878,41.543366126097,Flossmoor,Cook,3,1,3,2.0,30,15,"38, 80","19, 40"
+MED,Olympia Fields,"203rd St., 2 blocks East of Kedzie Ave.
+Olympia Fields, Illinois 60461",https://goo.gl/maps/MrbNYsY3C2k,-87.6902348284167,41.5211677911373,Olympia Fields,Cook,3,1,3,2.0,38,19,"30, 80","15, 40"
+MED,211th St. Lincoln Hwy.,"3200 W. 211th St.
+Olympia Fields, Illinois 60461",https://goo.gl/maps/fSZa5TTdXiN2,-87.6981443440451,41.5063101141833,"Olympia Fields, Park Forest, Matteson",Cook,7,1,8,2.142857142857143,38,19,"30, 80, 38, 79, 80, 38, 80","15, 40, 19, 40, 19, 40"
+MED,Matteson,"215th St. and Main St.
+Matteson, Illinois 60443",https://goo.gl/maps/EZyC8Bco5A92,-87.7023387349305,41.4985532254441,Matteson,Cook,2,1,2,2.0,38,19,80,40
+MED,Richton Park,"Sauk Trail, East of Governors Hwy.
+Richton Park, Illinois 60471",https://goo.gl/maps/vwHajVvW6V12,-87.7091558111254,41.4858303146293,Richton Park,Cook,2,1,3,2.5,80,40,"38, 79",19
+MED,University Park,"1900 University Parkway
+University Park, Illinois 60466",https://goo.gl/maps/WDrgjo4KWzJ2,-87.7231294407846,41.4596504100906,University Park,Will,2,1,3,2.5,80,40,"38, 79",19
 "BNSF, HC, MD-N, MD-W, NCS, SWS",Union Station,"210 South Canal St.
-Chicago, Illinois 60606",https://goo.gl/maps/JLzX1La9qRu,-87.63897568,41.87928599,Chicago,Cook,2,0,9,5,,,0
+Chicago, Illinois 60606",https://goo.gl/maps/JLzX1La9qRu,-87.6389756832246,41.8792859927963,Chicago,Cook,1,0,1,0.0,9,5,,
 "UP-N, UP-NW",Clybourn,"2001 N. Ashland Ave.
-Chicago, Illinois 60622",https://goo.gl/maps/Sd14hihpcfr,-87.66817666,41.91736572,Chicago,Cook,2,0,10,5,,,0
+Chicago, Illinois 60622",https://goo.gl/maps/Sd14hihpcfr,-87.668176655307,41.9173657227902,Chicago,Cook,1,0,1,0.0,10,5,,
 UP-N,Ravenswood,"4800 N. Ravenswood Ave.
-Chicago, Illinois 60640",https://goo.gl/maps/t6MUtvU5aEG2,-87.67441533,41.9682507,Chicago,Cook,2,0,13,7,,,0
+Chicago, Illinois 60640",https://goo.gl/maps/t6MUtvU5aEG2,-87.6744153268802,41.968250696102,Chicago,Cook,1,0,1,0.0,13,7,,
 UP-N,Rogers Park,"7000 N. Ravenswood Ave
-Chicago, Illinois 60626",https://goo.gl/maps/FByHSeb8f8n,-87.67555032,42.00932104,Chicago,Cook,2,0,14,7,,,0
+Chicago, Illinois 60626",https://goo.gl/maps/FByHSeb8f8n,-87.6755503215377,42.0093210390452,Chicago,Cook,1,0,1,0.0,14,7,,
+UP-N,Main St. Evanston,"79th St. at Exchange Ave.
+Chicago, Illinois 60649",https://goo.gl/maps/E7ae2zQR9PC2,-87.6801413520663,42.0336103821367,Evanston,Cook,3,1,4,2.333333333333333,18,9,"14, 16, 17","7, 8"
+UP-N,Davis St. Evanston,"901 Davis St.
+Evanston, Illinois 60201",https://goo.gl/maps/nudNB191VqQ2,-87.6846899193818,42.047829641586,Evanston,Cook,3,1,4,2.333333333333333,18,9,"14, 16, 17","7, 8"
+UP-N,Central St. Evanston,"1826 Central St.
+Evanston, Illinois 60201",https://goo.gl/maps/Qycq9NgK7RL2,-87.6981869234286,42.0640118500414,Evanston,Cook,3,1,4,2.333333333333333,18,9,"14, 16, 17","7, 8"
+UP-N,Kenilworth,"400 Richmond Rd.
+Kenilworth, Illinois 60043",https://goo.gl/maps/phxUBJ2bWqF2,-87.7169012118242,42.0863034505211,Kenilworth,Cook,1,1,1,2.0,18,9,,
+UP-N,Indian Hill,"111 N. Green Bay Rd.
+Winnetka , Illinois 60093",https://goo.gl/maps/D2UbLfVGfu52,-87.723658493694,42.0945033953123,Winnetka,Cook,2,2,2,4.0,18,9,57,29
+UP-N,Winnetka,"754 Elm St.
+Winnetka, Illinois 60093",https://goo.gl/maps/cNG8D9iQCDr,-87.7327619263384,42.1053717187661,Winnetka,Cook,2,2,2,4.0,18,9,57,29
+UP-N,Hubbard Woods,"1065 Gage St.
+Winnetka, Illinois 60093",https://goo.gl/maps/nYTTcFuUn8D2,-87.7436762186465,42.1183677081684,Winnetka,Cook,2,2,2,4.0,18,9,57,29
+UP-N,Glencoe,"724 Green Bay Rd.
+Glencoe, Illinois 60022",https://goo.gl/maps/CDY8pXvcB5u,-87.7581672881044,42.1355006285206,Glencoe,Cook,2,2,3,5.0,58,29,"18, 57",9
+UP-N,Braeside,"10 N. St. Johns Ave.
+Highland Park, Illinois 60035",https://goo.gl/maps/iBrAhc82TdS2,-87.7726852813868,42.1527842596798,Highland Park,Lake,1,1,2,3.0,58,29,57,
+UP-N,Ravinia,"510 Roger Williams Ave.
+Highland Park, Illinois 60035",https://goo.gl/maps/JKa5aKG9QaL2,-87.7829613515774,42.1650377263491,Highland Park,Lake,1,1,2,3.0,58,29,57,
+UP-N,Highland Park,"1700 St. Johns Ave.
+Highland Park, Illinois 60035",https://goo.gl/maps/W9SuxhjKeoL2,-87.7975923591994,42.1832714890643,Highland Park,Lake,1,1,2,3.0,58,29,57,
+UP-N,Highwood,"317 Green Bay Rd.
+Highwood, Illinois 60040",https://goo.gl/maps/8CzbXSuJbxk,-87.8107094243869,42.2033601515409,Highwood,Lake,1,1,1,2.0,58,29,,
+UP-N,Fort Sheridan,"461 W. Old Elm Road
+Highwood, Illinois 60035",https://goo.gl/maps/54xdVcNfCWK2,-87.8211147247966,42.2173943598117,"Highwood, Highland Park, Lake Forest",Lake,3,1,4,2.333333333333333,58,29,"57, 58, 58","29, 29"
+UP-N,Lake Forest,"691 N. Western Ave.
+Lake Forest, Illinois 60045",https://goo.gl/maps/WJ7LLdqKr5B2,-87.8397866982356,42.2524442653914,Lake Forest,Lake,1,1,1,2.0,58,29,,
+UP-N,Lake Bluff,"600 N. Sheridan Rd.
+Lake Bluff, Illinois 60044",https://goo.gl/maps/hx1NdYL7pb82,-87.846742765075,42.2798346708869,Lake Bluff,Lake,2,1,2,2.0,58,29,60,30
+UP-N,Great Lakes,"3000 S Sheridan Road
+North Chicago, Illinois 60088",https://goo.gl/maps/eAsdr1JxJsT2,-87.8466261448389,42.3069851132378,North Chicago,Lake,1,1,1,2.0,58,29,,
 UP-N,North Chicago,"1633 Lakeside Ave.
-North Chicago, Illinois 60064",https://goo.gl/maps/gzTwhyWuS9y,-87.83713071,42.32878627,North Chicago,Lake,2,0,60,30,,,0
+North Chicago, Illinois 60064",https://goo.gl/maps/gzTwhyWuS9y,-87.8371307101856,42.3287862707174,North Chicago,Lake,1,0,1,0.0,60,30,,
 UP-N,Zion,"2501 S. Eden Rd.
-Zion, Illinois 60099",https://goo.gl/maps/QUy69QgXpDB2,-87.81806999,42.4494959,Zion,Lake,2,0,61,31,,,0
+Zion, Illinois 60099",https://goo.gl/maps/QUy69QgXpDB2,-87.8180699868769,42.4494959049651,Zion,Lake,1,0,1,0.0,61,31,,
 UP-N,Winthrop Harbor,"7th St., 1 block East of Ravine
-Winthrop Harbor, Illinois 60096",https://goo.gl/maps/fCEQT8GykCp,-87.81622662,42.48277355,Winthrop Harbor,Lake,2,0,61,31,,,0
+Winthrop Harbor, Illinois 60096",https://goo.gl/maps/fCEQT8GykCp,-87.816226618818,42.4827735496773,Winthrop Harbor,Lake,1,0,1,0.0,61,31,,
+MD-N,Fox Lake,"Nippersink Blvd. At Grand Ave.
+Fox Lake, Illinois 60020",https://goo.gl/maps/H9gry58J4zJ2,-88.1824095293613,42.3983569630057,Fox Lake,Lake,1,1,1,2.0,64,32,,
+MD-N,Ingleside,"Washington St. and Rollins Rd.
+Fox Lake, Illinois 60041",https://goo.gl/maps/ATWfUqHSndx,-88.1535483297622,42.3838025178148,Fox Lake,Lake,1,1,1,2.0,64,32,,
 MD-N,Long Lake,"Decorah Ave. and Route 134
-Lake County, Illinois 60041",https://goo.gl/maps/p9x3xSgh7Do,-88.1280302,42.36787861,unincorporated,Lake,2,0,62,31,,,0
+Lake County, Illinois 60041",https://goo.gl/maps/p9x3xSgh7Do,-88.1280301980564,42.3678786051183,unincorporated,Lake,1,0,1,0.0,62,31,,
+MD-N,Round Lake,"Route 134 and Cedar Lake Rd.
+Round Lake , Illinois 60073",https://goo.gl/maps/aFKQyAMbVmr,-88.0940144647704,42.3546519477534,Round Lake,Lake,3,2,3,4.0,62,31,"52, 64","26, 32"
+MD-N,Grayslake,"Lake St. and St. Paul St.
+Grayslake , Illinois 60030",https://goo.gl/maps/PMPi4BUkAHR2,-88.0433511729749,42.3336048505894,Grayslake,Lake,2,1,3,2.5,62,31,"52, 61",26
+NCS,Prairie Crossing/Libertyville,"3001 Midlothian Road
+Libertyville, Illinois 60048",https://goo.gl/maps/zn28RcvWXrQ2,-88.0173347892022,42.3179427099565,Libertyville,Lake,3,1,3,2.0,62,31,"52, 59","26, 30"
+MD-N,Libertyville,"200 W. Lake St. at Milwaukee Ave.
+Libertyville, Illinois 60048",https://goo.gl/maps/zirusuNazE12,-87.9562157092026,42.291047224005,Libertyville,Lake,3,1,3,2.0,62,31,"52, 59","26, 30"
+MD-N,Lake Forest,"911 Telegraph Road
+Lake Forest , Illinois 60045",https://goo.gl/maps/16GhNbrCLK22,-87.8745856421722,42.2236697646,Lake Forest,Lake,1,1,1,2.0,58,29,,
+MD-N,Deerfield,"860 Deerfield Rd., 2 blks. W. of Rt.43
+Deerfield, Illinois 60015",https://goo.gl/maps/Gh9hPJr4VQ92,-87.8497766319045,42.1680187807891,Deerfield,Lake,1,1,2,3.0,58,29,57,
+MD-N,Lake Cook Road,"601 Lake Cook Road
+Deerfield, Illinois 60015",https://goo.gl/maps/Vf4cJWvFS1R2,-87.8410541147979,42.1518599672593,Deerfield,"Cook, Lake",1,1,2,3.0,57,29,58,
+MD-N,Northbrook,"1401 Shermer Rd.
+Northbrook, Illinois 60062",https://goo.gl/maps/1N9vkMf1k682,-87.8277721252791,42.1268649145923,Northbrook,Cook,2,2,3,5.0,57,29,"17, 58",9
+MD-N,Glenview,"1116 Depot Street
+Glenview, Illinois 60025",https://goo.gl/maps/7TjbVHrs5uN2,-87.8058478540634,42.0750072597112,Glenview,Cook,3,2,4,4.666666666666666,17,9,"55, 56, 57","28, 29"
+MD-N,Golf,"1 Overlook Drive
+Golf , Illinois 60029",https://goo.gl/maps/i2K965tLtkP2,-87.7971595708621,42.0582974588975,"Golf, Glenview",Cook,5,2,6,4.4,17,9,"15, 17, 55, 56, 57","8, 9, 28, 29"
+MD-N,Morton Grove,"8501 Lehigh Ave
+Morton Grove, Illinois 60053",https://goo.gl/maps/aKdc6ho3vKJ2,-87.7850242806873,42.0349756296669,Morton Grove,Cook,3,1,4,2.333333333333333,15,8,"16, 17, 55","9, 28"
 MD-N,Edgebrook,"5438 W. Devon
-Chicago, Illinois 60646",https://goo.gl/maps/QndVD7DQyUH2,-87.76572375,41.99781748,Chicago,Cook,2,0,15,8,,,0
+Chicago, Illinois 60646",https://goo.gl/maps/QndVD7DQyUH2,-87.7657237506754,41.9978174756166,Chicago,Cook,1,0,1,0.0,15,8,,
 MD-N,Forest Glen,"5310 Forest Glen
-Chicago, Illinois 60630",https://goo.gl/maps/qLDcMzrBTS52,-87.75553311,41.97818627,Chicago,Cook,2,0,19,10,,,0
+Chicago, Illinois 60630",https://goo.gl/maps/qLDcMzrBTS52,-87.7555331063218,41.9781862749684,Chicago,Cook,1,0,1,0.0,19,10,,
 MD-N,Mayfair,"4737W. Montrose
-Chicago, Illinois 60641",https://goo.gl/maps/AQZ4gk8ndrx,-87.74620758,41.96021394,Chicago,Cook,2,0,19,10,,,0
+Chicago, Illinois 60641",https://goo.gl/maps/AQZ4gk8ndrx,-87.7462075842831,41.9602139413628,Chicago,Cook,1,0,1,0.0,19,10,,
 MD-N,Grayland,"3805 N. Kilbourn St.
-Chicago, Illinois 60641",https://goo.gl/maps/z5skLcCbxGr,-87.74035335,41.94887921,Chicago,Cook,2,0,19,10,,,0
+Chicago, Illinois 60641",https://goo.gl/maps/z5skLcCbxGr,-87.740353353279,41.9488792133924,Chicago,Cook,1,0,1,0.0,19,10,,
 MD-N,Healy,"4014 W. Fullerton Ave.
-Chicago, Illinois 60639",https://goo.gl/maps/poxxzSiseWA2,-87.72786485,41.92474372,Chicago,Cook,2,0,3,2,,,0
+Chicago, Illinois 60639",https://goo.gl/maps/poxxzSiseWA2,-87.7278648469762,41.9247437163662,Chicago,Cook,1,0,1,0.0,3,2,,
 UP-NW,Irving Park,"3931 N. Avondale
-Chicago, Illinois 60641",https://goo.gl/maps/t68osJZfziC2,-87.73117906,41.95323485,Chicago,Cook,2,0,19,10,,,0
+Chicago, Illinois 60641",https://goo.gl/maps/t68osJZfziC2,-87.7311790564521,41.9532348518093,Chicago,Cook,1,0,1,0.0,19,10,,
 UP-NW,Jefferson Park,"4963 N. Milwaukee Ave.
-Chicago, Illinois 60630",https://goo.gl/maps/AyKdbzQsUcq,-87.76212296,41.97076156,Chicago,Cook,2,0,19,10,,,0
+Chicago, Illinois 60630",https://goo.gl/maps/AyKdbzQsUcq,-87.7621229552579,41.9707615557708,Chicago,Cook,1,0,1,0.0,19,10,,
 UP-NW,Gladstone Park,"5500 N. Austin Blvd.
-Chicago, Illinois 60630",https://goo.gl/maps/Zdo49tF6uPF2,-87.77794953,41.97971215,Chicago,Cook,2,0,19,10,,,0
+Chicago, Illinois 60630",https://goo.gl/maps/Zdo49tF6uPF2,-87.777949530428,41.9797121470055,Chicago,Cook,1,0,1,0.0,19,10,,
 UP-NW,Norwood Park,"6088 N. Northwest Highway
-Chicago, Illinois 60631",https://goo.gl/maps/tbsD8GfvBAq,-87.798982,41.9916311,Chicago,Cook,2,0,20,10,,,0
+Chicago, Illinois 60631",https://goo.gl/maps/tbsD8GfvBAq,-87.798982004543,41.9916311028279,Chicago,Cook,1,0,1,0.0,20,10,,
 UP-NW,Edison Park,"6730 North Olmstead Avenue
-Chicago, Illinois 60631",https://goo.gl/maps/4wqaDaqnHsQ2,-87.81761138,42.00216332,Chicago,Cook,2,0,20,10,,,0
+Chicago, Illinois 60631",https://goo.gl/maps/4wqaDaqnHsQ2,-87.8176113752564,42.0021633190706,Chicago,Cook,1,0,1,0.0,20,10,,
+UP-NW,Dee Road,"950 Busse Highway
+Park Ridge, Illinois 60068",https://goo.gl/maps/WXv96WbzJJL2,-87.8563798847893,42.0240748634151,Park Ridge,Cook,3,0,4,0.0,55,28,"15, 20, 56","8, 10"
+UP-NW,Park Ridge,"100 S. Summit Ave.
+Park Ridge, Illinois 60068",https://goo.gl/maps/FFKQjgqq2PU2,-87.8317031587203,42.0101305709671,Park Ridge,Cook,3,0,4,0.0,55,28,"15, 20, 56","8, 10"
+UP-NW,Des Plaines,"1501 Miner St.
+Des Plaines, Illinois 60016",https://goo.gl/maps/oSk4gmuX35m,-87.88665620525,42.0408561640027,Des Plaines,Cook,5,1,6,2.2,55,28,"20, 53, 56, 57, 77","10, 27, 29, 39"
+UP-NW,Cumberland,"475 E. Northwest Highway
+Des Plaines, Illinois 60016",https://goo.gl/maps/bzgeEF9xBa32,-87.9122785633252,42.0522918151471,Des Plaines,Cook,5,1,6,2.2,53,27,"20, 55, 56, 57, 77","10, 28, 29, 39"
 UP-NW,Mount Prospect,"13 E. Northwest Hwy. (at Main St.)
-Mount Prospect, Illinois 60056",https://goo.gl/maps/BBWJ35eJVVr,-87.93619621,42.06297644,Mount Prospect,Cook,2,0,53,27,,,0
+Mount Prospect, Illinois 60056",https://goo.gl/maps/BBWJ35eJVVr,-87.9361962076407,42.0629764424968,Mount Prospect,Cook,1,0,1,0.0,53,27,,
+UP-NW,Arlington Heights,"45 W. Northwest Highway
+Arlington Heights, Illinois 60004",https://goo.gl/maps/aEKbnyNpvpF2,-87.9836882727556,42.0841428998186,Arlington Heights,Cook,4,2,5,4.5,54,27,"51, 53, 56, 57","26, 28, 29"
+UP-NW,Arlington Park,"2121 W. Northwest Highway
+Arlington Heights, Illinois 60004",https://goo.gl/maps/sh4WDJtpgQt,-88.0090612009643,42.0954435197301,Arlington Heights,Cook,4,2,5,4.5,54,27,"51, 53, 56, 57","26, 28, 29"
+UP-NW,Palatine,"137 W. Wood
+Palatine, Illinois 60067",https://goo.gl/maps/1BuV9zK79s42,-88.0481704629831,42.1128414352094,Palatine,Cook,2,1,3,2.5,51,26,"53, 54",27
+UP-NW,Barrington,"201 S. Spring Street
+Barrington, Illinois 60010",https://goo.gl/maps/4uDupdANzkJ2,-88.1321657611083,42.1528895493746,Barrington,Cook,1,1,2,3.0,52,26,51,
+UP-NW,Fox River Grove,"4015 N. Northwest Highway
+Fox River Grove, Illinois 60021",https://goo.gl/maps/JgnuMWh8EDo,-88.2194628816845,42.1978344761863,Fox River Grove,McHenry,1,1,1,2.0,52,26,,
+UP-NW,Cary,"100 W. Main St. (at Northwest Hwy.)
+Cary, Illinois 60013",https://goo.gl/maps/QgsgmuA5sN32,-88.2414050264016,42.20911205411,Cary,McHenry,2,2,2,4.0,63,32,52,26
+UP-NW,Crystal Lake,"70 E. Woodstock Ave. and Grant St.
+Crystal Lake, Illinois 60014",https://goo.gl/maps/oH27ZAM7aUx,-88.3170159985662,42.244180760334,Crystal Lake,McHenry,3,3,4,7.0,63,32,"66, 69, 70","33, 35"
+UP-NW,McHenry (Branch Line),"4005 Main Street
+McHenry, Illinois 60050",https://goo.gl/maps/CHdQEZLqAeS2,-88.2761591227624,42.3435742700548,McHenry,McHenry,1,1,2,3.0,63,32,64,
+UP-NW,Woodstock,"90 Church Street
+Woodstock, Illinois 60098",https://goo.gl/maps/mVPBAQ2tp7w,-88.4474286663575,42.3170641861256,Woodstock,McHenry,2,2,2,4.0,63,32,69,35
+UP-NW,Harvard,"1 N. Ayer Street
+Harvard, Illinois 60033",https://goo.gl/maps/bdwwG5Ds7mR2,-88.6173949523483,42.4196399339888,Harvard,McHenry,1,1,1,2.0,69,35,,
+MD-W,Big Timber Road,"2025 Big Timber Road
+Elgin, Illinois 60123",https://goo.gl/maps/CycjyJtcQFU2,-88.3278666260711,42.058654329455,Elgin,Kane,4,2,5,4.5,66,33,"43, 49, 65, 70","22, 25, 35"
+MD-W,Elgin,"109 W. Chicago St.
+Elgin, Illinois 60123",https://goo.gl/maps/CsRtucUucom,-88.2863284513713,42.0362034875295,Elgin,Kane,4,2,5,4.5,43,22,"49, 65, 66, 70","25, 33, 35"
+MD-W,National Street,"85 National Street
+Elgin, Illinois 60120",https://goo.gl/maps/Vy9Ag8K3gVk,-88.2786372079589,42.0264353214943,Elgin,Kane,4,2,5,4.5,49,25,"43, 65, 66, 70","22, 33, 35"
+MD-W,Bartlett,"120 E. Railroad Avenue
+Bartlett, Illinois 60103",https://goo.gl/maps/i8fLMZguv8K2,-88.1861143909153,41.9925125771708,Bartlett,Cook,5,2,7,4.800000000000001,49,25,"43, 44, 47, 48, 56, 65","22, 24, 28, 33"
+MD-W,Hanover Park,"1975 W Lake St.
+Hanover Park, Illinois 60133",https://goo.gl/maps/8htfKm28sMs,-88.1492288923752,41.9881334038113,Hanover Park,"Cook, DuPage",5,2,5,4.0,56,28,"44, 46, 48, 49","22, 23, 24, 25"
+MD-W,Schaumburg,"2000 S. Springinsguth Rd.
+Schaumburg, Illinois 60193",https://goo.gl/maps/2odCY5aBv4U2,-88.1182304055171,41.9892528008098,"Schaumburg, Roselle","Cook, DuPage",7,2,7,4.0,56,28,"44, 48, 51, 53, 48, 56","22, 24, 26, 27, 24, 28"
+MD-W,Medinah,"Medinah Rd., 1 block North of Irving Park Rd.
+DuPage County, Illinois 60157",https://goo.gl/maps/r9jpvBZTxy22,-88.0523618661782,41.9785584455458,unincorporated,DuPage,1,1,1,2.0,48,24,,
+MD-W,Itasca,"Irving Park Rd. (Rt.19) and Maple St.
+Itasca, Illinois 60143",https://goo.gl/maps/xZJiaoe4RXL2,-88.0140609100628,41.9716244566424,Itasca,DuPage,1,1,1,2.0,48,24,,
+MD-W,Wood Dale,"199 Division Street
+Wood Dale, Illinois 60191",https://goo.gl/maps/LUtT5WbmVwH2,-87.9747751865168,41.9623763300641,Wood Dale,DuPage,2,1,2,2.0,48,24,77,39
+MD-W,Bensenville,"110 W. Main St.
+Bensenville, Illinois 60106",https://goo.gl/maps/VC7ZRu762m82,-87.9418288405695,41.9570203856571,Bensenville,DuPage,3,1,3,2.0,77,39,"48, 56","24, 28"
+MD-W,Mannheim,"Front St. and Lincoln St.
+Franklin Park, Illinois 60130",https://goo.gl/maps/CuFH514SBfS2,-87.884051566122,41.9417726807967,Franklin Park,Cook,3,1,3,2.0,77,39,"20, 45","10, 23"
+MD-W,Franklin Park,"3148 Rose Street
+Franklin Park, Illinois 60131",https://goo.gl/maps/VdrLkvp3YAQ2,-87.8665003284075,41.936491021229,Franklin Park,Cook,3,1,3,2.0,77,39,"20, 45","10, 23"
+"MD-W, NCS",River Grove,"8421 Arnold Ave.
+River Grove, Illinois 60171",https://goo.gl/maps/tAcfwTJymkC2,-87.8364321170554,41.9310219573493,River Grove,Cook,2,0,3,0.0,20,10,"77, 78",39
+MD-W,Elmwood Park,"7600 W. Grand Ave.
+Elmwood Park, Illinois 60707",https://goo.gl/maps/VCnQwXtPt462,-87.8151654956825,41.9250278565336,Elmwood Park,Cook,2,0,3,0.0,77,39,"20, 78",10
 MD-W,Mont Clare,"7007 W. Medill Street
-Chicago, Illinois 60707",https://goo.gl/maps/EA3guCBpfD52,-87.80154434,41.92187451,Chicago,Cook,2,0,78,39,,,0
+Chicago, Illinois 60707",https://goo.gl/maps/EA3guCBpfD52,-87.8015443373361,41.9218745069524,Chicago,Cook,1,0,1,0.0,78,39,,
 MD-W,Mars,"6801 W. Shakespeare Ave.
-Chicago, Illinois 60707",https://goo.gl/maps/6Z3TdcvKjc52,-87.79440084,41.91928754,Chicago,Cook,2,0,78,39,,,0
+Chicago, Illinois 60707",https://goo.gl/maps/6Z3TdcvKjc52,-87.7944008389761,41.9192875381985,Chicago,Cook,1,0,1,0.0,78,39,,
 MD-W,Galewood,"2031 N. Narragansett Ave.
-Chicago, Illinois 60601",https://goo.gl/maps/gKVKMmFNZbr,-87.78644251,41.91657428,Chicago,Cook,2,0,78,39,,,0
+Chicago, Illinois 60601",https://goo.gl/maps/gKVKMmFNZbr,-87.7864425081527,41.9165742813926,Chicago,Cook,1,0,1,0.0,78,39,,
 MD-W,Hanson Park,"5621 W. Armitage Ave.
-Chicago, Illinois 60639",https://goo.gl/maps/TZWyY2rKAKP2,-87.7668798,41.91672262,Chicago,Cook,2,0,4,2,,,0
+Chicago, Illinois 60639",https://goo.gl/maps/TZWyY2rKAKP2,-87.7668798034162,41.9167226219258,Chicago,Cook,1,0,1,0.0,4,2,,
 "MD-N, MD-W, NCS",Western Avenue,"420 N. Artesian
-Chicago, Illinois 60612",https://goo.gl/maps/jf25XpAWRUw,-87.68827586,41.88908865,Chicago,Cook,2,0,10,5,,,0
+Chicago, Illinois 60612",https://goo.gl/maps/jf25XpAWRUw,-87.6882758553436,41.8890886540128,Chicago,Cook,1,0,1,0.0,10,5,,
+UP-W,Oak Park Marion St.,"1115 W. North Blvd.
+Oak Park, Illinois 60301",https://goo.gl/maps/1TtyHY5fmh52,-87.8015284581542,41.8870480680488,Oak Park,Cook,2,1,3,2.5,78,39,"7, 8",4
+UP-W,River Forest,"8001 W. Central Avenue
+River Forest, Illinois 60305",https://goo.gl/maps/2SxrEUE3wC42,-87.8246208042147,41.8868592006251,River Forest,Cook,2,1,2,2.0,78,39,7,4
+UP-W,Maywood,"450 W. St. Charles
+Maywood, Illinois 60153",https://goo.gl/maps/VTk5SnaWJH12,-87.8386872439892,41.8883423252428,Maywood,Cook,2,1,3,2.5,7,4,"77, 78",39
+UP-W,Melrose Park,"1801 W. Main St.
+Melrose Park, Illinois 60160",https://goo.gl/maps/xT1B2zW13a52,-87.8558627788626,41.8902445216965,"Melrose Park, Maywood",Cook,4,1,6,2.5,7,4,"77, 78, 7, 77, 78","39, 4, 39"
+UP-W,Berkeley,"5900 W. Park Avenue
+Berkeley, Illinois 60163",https://goo.gl/maps/3gtmvro2cC32,-87.9157501418564,41.8961798489046,Berkeley,Cook,1,1,1,2.0,7,4,,
+UP-W,Elmhurst,"128 W. 1st St. (at York Rd.)
+Elmhurst, Illinois 60126",https://goo.gl/maps/wLSHBwicxuq,-87.9409042527939,41.899683630471,Elmhurst,DuPage,3,2,4,4.666666666666666,45,23,"7, 46, 77","4, 39"
+UP-W,Glen Ellyn,"551 Crescent Blvd. (at Main St.)
+Glen Ellyn, Illinois 60137",https://goo.gl/maps/xMrrGvqzXNs,-88.0647172847404,41.8764383856172,Glen Ellyn,DuPage,3,2,3,4.0,42,21,"46, 47","23, 24"
+UP-W,College Avenue,"303 N. President Street
+Wheaton, Illinois 60187",https://goo.gl/maps/GrULFoeoCS62,-88.0903698446001,41.868300830949,Wheaton,DuPage,2,1,2,2.0,42,21,47,24
+UP-W,Wheaton,"402 W. Front St.
+Wheaton, Illinois 60187",https://goo.gl/maps/id5oqm4sKmk,-88.112090714109,41.8643922155424,Wheaton,DuPage,2,1,2,2.0,47,24,42,21
+UP-W,Winfield,"Jewell Rd. and Winfield Rd.
+Winfield, Illinois 60190",https://goo.gl/maps/uexrR5X32Cz,-88.15681341863,41.8699048396924,Winfield,DuPage,2,1,2,2.0,47,24,49,25
 UP-W,West Chicago,"508 W. Main St.
-West Chicago, Illinois 60185",https://goo.gl/maps/EeaH4dMgf3B2,-88.19899226,41.88108002,West Chicago,DuPage,2,0,49,25,,,0
+West Chicago, Illinois 60185",https://goo.gl/maps/EeaH4dMgf3B2,-88.1989922633126,41.8810800191517,West Chicago,DuPage,1,0,1,0.0,49,25,,
+UP-W,Geneva,"328 Crescent Place
+Geneva, Illinois 60134",https://goo.gl/maps/xsiWbwtrJdS2,-88.3100701436856,41.8815502362885,Geneva,Kane,3,1,3,2.0,83,42,"49, 65","25, 33"
+BNSF,La Vergne,"Windsor and Ridgeland Ave.
+Berwyn, Illinois 60402",https://goo.gl/maps/oKZAVNYJZZ72,-87.7840064907936,41.8354468095181,Berwyn,Cook,3,1,3,2.0,2,1,"8, 21","4, 11"
+SWS,Orland Park 179th St.,"179th St. and Southwest Hwy.
+Orland Park, Illinois 60462",https://goo.gl/maps/8mDuLYCMiYo,-87.9024859950785,41.5638095705742,Orland Park,Cook,4,1,5,2.25,37,19,"27, 28, 35, 82","14, 18, 41"
+MD-N,Glen of North Glenview,"3000 Old Willow Rd.
+Glenview, Illinois 60025",https://goo.gl/maps/iPMbLzLzgcp,-87.8157432303494,42.0975747166316,Glenview,Cook,3,2,4,4.666666666666666,17,9,"55, 56, 57","28, 29"
+UP-N,Waukegan,"95 N. Spring St.
+Waukegan, Illinois 60085",https://goo.gl/maps/x43h61ASEwk,-87.8281382116933,42.3600975904257,Waukegan,Lake,3,1,5,2.6666666666666665,60,30,"52, 59, 61, 62","26, 31"
+SWS,Palos Heights,"11451 Southwest Highway
+Palos Heights, Illinois 60465",https://goo.gl/maps/vkpjXULSFeA2,-87.8071735038653,41.6819746544949,Palos Heights,Cook,2,0,3,0.0,35,18,"27, 36",14
+UP-NW,Pingree Rd.,"570 Congress Pkwy. (at Pingree Rd.)
+Crystal Lake, Illinois 60014",https://goo.gl/maps/hHtXb3gDkdM2,-88.2980582543167,42.234141496718,Crystal Lake,McHenry,3,3,4,7.0,63,32,"66, 69, 70","33, 35"
+NCS,Belmont Avenue/Franklin Park,"9280 Belmont Avenue
+Franklin Park, Illinois 60131",https://goo.gl/maps/iMVnpizqieF2,-87.8603628996038,41.9386030555709,Franklin Park,Cook,3,1,3,2.0,20,10,"45, 77","23, 39"
+NCS,Schiller Park,"4555 Ruby Street
+Schiller Park, Illinois 60176",https://goo.gl/maps/9bvTzc6BA682,-87.8703780088755,41.9628426309382,Schiller Park,Cook,2,0,2,0.0,20,10,77,39
+NCS,Washington St.,"330 W. Washington St.
+Grayslake , Illinois 60030",https://goo.gl/maps/KeBbyxPa3ek,-88.0505130548789,42.3597122606106,Grayslake,Lake,2,1,3,2.5,62,31,"52, 61",26
+NCS,Rosemont,"10005 Balmoral Avenue
+Rosemont, Illinois 60018",https://goo.gl/maps/xyzM4u93Day,-87.8737580179271,41.9757005211986,Rosemont,Cook,3,0,3,0.0,20,10,"55, 77","28, 39"
+UP-W,La Fox,"40 W. 999 Keslinger Rd.
+Kane County, Illinois 60134",https://goo.gl/maps/6AmjqQQq7JG2,-88.4118113014108,41.8867168838747,unincorporated,Kane,1,1,1,2.0,65,33,,
+UP-W,Elburn,"43 W. 166 Keslinger Rd.
+Elburn, Illinois 60119",https://goo.gl/maps/yXSjbAH5BMw,-88.4641353632623,41.8907461962884,Elburn,Kane,2,2,2,4.0,65,33,70,35
+SWS,Manhattan,"15601 W. Sweedler Rd.
+Manhattan , Illinois 60442",https://goo.gl/maps/fTf6ChiYZHB2,-87.9887210383056,41.418951777325,Manhattan,Will,2,1,2,2.0,80,40,86,43
+SWS,Laraway Road,"1861 Village Station Blvd.
+New Lenox, Illinois 60451",https://goo.gl/maps/DrMoJ2W98G12,-87.9599698127554,41.4847845593419,New Lenox,Will,3,1,3,2.0,80,40,"37, 86","19, 43"
 MD-W,Grand/Cicero,"1833 N. Cicero Ave.
-Chicago, Illinois 60639",https://goo.gl/maps/53xBi9pmjC92,-87.74654719,41.91454904,Chicago,Cook,2,0,4,2,,,0
+Chicago, Illinois 60639",https://goo.gl/maps/53xBi9pmjC92,-87.7465471862469,41.9145490374242,Chicago,Cook,1,0,1,0.0,4,2,,
 RID,Lovana S. Jones/Bronzeville,"106 West 35th Street
-Chicago, Illinois 60616",https://goo.gl/maps/Y4rzCDsykWF2,-87.62941564,41.83146077,Chicago,Cook,2,0,6,3,,,0
+Chicago, Illinois 60616",https://goo.gl/maps/Y4rzCDsykWF2,-87.6294156418721,41.8314607724969,Chicago,Cook,1,0,1,0.0,6,3,,
+HC,Romeoville,"899 E. Romeo Rd
+Romeoville, Illinois 60446",https://goo.gl/maps/tSMcppGNkhM2,-88.0492604493786,41.6372572334259,Romeoville,Will,3,2,3,4.0,85,43,"82, 98","41, 49"
 UP-N,Peterson/Ridge,"1780 W Peterson Ave
-Chicago, IL 60660",,-87.67491479,41.99097344,Chicago,Cook,2,0,16,8,,,0
+Chicago, IL 60660",,-87.6749147938206,41.99097343876,Chicago,Cook,1,0,1,0.0,16,8,,

@@ -192,8 +192,10 @@ def getData(reportType='flat'):
             senateNum = checkDistrict(test_point, senate, 'NAME')   #Dist_Num
             adjHouse = []
             adjSenate = []
-            totalAdjacentElecteds = 0
+            totalAdjacentSenate = 0
+            totalAdjacentHouse = 0
             nonYesSenateVoteTally = 0
+            priority = 0.0
             if feature['properties']['MUNI']:
                 if "," in feature['properties']['MUNI']:
                     for muni in feature['properties']['MUNI'].split(','):
@@ -209,13 +211,15 @@ def getData(reportType='flat'):
                     adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
                 if not houseNum in adjHouse and houseNum != 0: adjHouse.append(houseNum)
                 if not senateNum in adjSenate and senateNum != 0: adjSenate.append(senateNum)
-                totalAdjacentElecteds = len(adjHouse) + len(adjSenate)
+                totalAdjacentSenate =  len(adjSenate)
+                totalAdjacentHouse = len(adjHouse)
                 nonYesSenateVoteTally = getVoteTally([int(item) for item in adjSenate if not item is None], peopleVotesDf, ['Nay', 'NV'])
                 adjHouse.remove(houseNum)
                 adjSenate.remove(senateNum)
+                priority = ((nonYesSenateVoteTally / totalAdjacentSenate) * totalAdjacentHouse) + nonYesSenateVoteTally
 
             if feature['properties']['ADDRESS'] is not None:
-                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "\n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "X-Coord": test_point.x, "Y-Coord": test_point.y, "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentElecteds": totalAdjacentElecteds, "NonYesSenateVoteTally": nonYesSenateVoteTally, "HouseRep": houseNum, "SenateRep": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
+                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "\n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "X-Coord": test_point.x, "Y-Coord": test_point.y, "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentSenate": totalAdjacentSenate, "NonYesSenateVoteTally": nonYesSenateVoteTally, "TotalAdjacentHouse": totalAdjacentHouse, "Priority": priority, "HouseRep": houseNum, "SenateRep": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
             # print(feature['properties']['LINE'], feature['properties']['STANAME'], feature['properties']['MUNI'], houseNum, senateNum, adjHouse, adjSenate)
 
         df = pandas.json_normalize(data)
