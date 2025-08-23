@@ -2642,6 +2642,7 @@
             </IconStyle>
         </Style>
         <name>Metra Stations</name>
+        <description>Priority Formula: (([Total number of 'No' or 'NV' Senate votes adjacent to station] / [Total number of Senators adjacent to station]) * [Total number of Representatives adjacent to station]) + [Total number of 'No' or 'NV' Senate votes adjacent to station]</description>
         <Placemark id="3">
             <name>Joliet</name>
             <description/>

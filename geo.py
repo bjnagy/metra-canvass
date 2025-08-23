@@ -103,6 +103,16 @@ def getVoteTally(electeds, peopleVotesDf, voteTypes):
     #print(results)
     return len(results)
 
+def getVote(districtNum, peopleVotesDf, chamber='Senate'):
+    #print(peopledf, votesdf)
+    #peopleVotes = peopledf.join(votesdf, on='people_id', rsuffix='_right')
+    if not districtNum is None:
+        results = peopleVotesDf.loc[(peopleVotesDf['district'] == int(districtNum)), ['vote_text']].iloc[-1] #(peopleVotesDf['chamber'] == chamber)
+        #print(results)
+        return results['vote_text']
+    else:
+        return ""
+
 def getData(reportType='flat'):
 
     stations = requests.get('https://services3.arcgis.com/6LvtIYUSMXW8Tb6o/ArcGIS/rest/services/metra_stations_2018/FeatureServer/0/query?where=1%3D1&objectIds=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&resultType=none&distance=0.0&units=esriSRUnit_Meter&relationParam=&returnGeodetic=false&outFields=*&returnGeometry=true&featureEncoding=esriDefault&multipatchOption=xyFootprint&maxAllowableOffset=&geometryPrecision=&outSR=&defaultSR=&datumTransformation=&applyVCSProjection=false&returnIdsOnly=false&returnUniqueIdsOnly=false&returnCountOnly=false&returnExtentOnly=false&returnQueryGeometry=false&returnDistinctValues=false&cacheHint=false&collation=&orderByFields=&groupByFieldsForStatistics=&outStatistics=&having=&resultOffset=&resultRecordCount=&returnZ=false&returnM=false&returnTrueCurves=false&returnExceededLimitFeatures=true&quantizationParameters=&sqlFormat=none&f=pgeojson&token=')
@@ -186,6 +196,7 @@ def getData(reportType='flat'):
         votesdf = pandas.json_normalize(votes)
         peopleVotesDf = pandas.merge(peopledf, votesdf,how='left', on='people_id')
         peopleVotesDf = peopleVotesDf.loc[(peopleVotesDf['chamber'] == 'Senate')]
+        tallyVoteType = ['Nay','NV']
         for feature in stations.json()['features']:
             test_point = Point(feature['geometry']['coordinates'])
             houseNum = checkDistrict(test_point, house, 'NAME') #District_N
@@ -196,6 +207,7 @@ def getData(reportType='flat'):
             totalAdjacentHouse = 0
             nonYesSenateVoteTally = 0
             priority = 0.0
+            senatorVote = ""
             if feature['properties']['MUNI']:
                 if "," in feature['properties']['MUNI']:
                     for muni in feature['properties']['MUNI'].split(','):
@@ -211,15 +223,21 @@ def getData(reportType='flat'):
                     adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
                 if not houseNum in adjHouse and houseNum != 0: adjHouse.append(houseNum)
                 if not senateNum in adjSenate and senateNum != 0: adjSenate.append(senateNum)
-                totalAdjacentSenate =  len(adjSenate)
+                adjHouse = list(set(adjHouse))
+                adjSenate = list(set(adjSenate))
                 totalAdjacentHouse = len(adjHouse)
-                nonYesSenateVoteTally = getVoteTally([int(item) for item in adjSenate if not item is None], peopleVotesDf, ['Nay', 'NV'])
+                totalAdjacentSenate =  len(adjSenate)
+                senatorVote = getVote(senateNum, peopleVotesDf)
+                nonYesSenateVoteTally = getVoteTally([int(item) for item in adjSenate if not item is None], peopleVotesDf, tallyVoteType)
                 adjHouse.remove(houseNum)
                 adjSenate.remove(senateNum)
                 priority = ((nonYesSenateVoteTally / totalAdjacentSenate) * totalAdjacentHouse) + nonYesSenateVoteTally
+                if senatorVote in tallyVoteType:
+                    priority = priority + 1
 
             if feature['properties']['ADDRESS'] is not None:
-                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "\n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "X-Coord": test_point.x, "Y-Coord": test_point.y, "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentSenate": totalAdjacentSenate, "NonYesSenateVoteTally": nonYesSenateVoteTally, "TotalAdjacentHouse": totalAdjacentHouse, "Priority": priority, "HouseRep": houseNum, "SenateRep": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
+                data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Address": feature['properties']['ADDRESS'] + "\n" + feature['properties']['ADDRESS2'], "GoogleMapsURL": feature['properties']['GOOGURL'], "X-Coord": test_point.x, "Y-Coord": test_point.y, "Municipality": feature['properties']['MUNI'], "County": feature['properties']['COUNTY'], "TotalAdjacentSenate": totalAdjacentSenate, "NonYesSenateVoteTally": nonYesSenateVoteTally, "TotalAdjacentHouse": totalAdjacentHouse, "Priority": priority, "SenatorVote": senatorVote, "HouseDistrict": houseNum, "SenateDistrict": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
+
             # print(feature['properties']['LINE'], feature['properties']['STANAME'], feature['properties']['MUNI'], houseNum, senateNum, adjHouse, adjSenate)
 
         df = pandas.json_normalize(data)
@@ -258,6 +276,7 @@ def createKML(filePath, outputName):
 
     map = Kml()
     map.document.name = "Metra Stations"
+    map.document.description = "Priority Formula: (([Total number of 'No' or 'NV' Senate votes adjacent to station] / [Total number of Senators adjacent to station]) * [Total number of Representatives adjacent to station]) + [Total number of 'No' or 'NV' Senate votes adjacent to station]"
     #top_folder = map.newfolder(name="Metra Stations")
 
     #priorities = df['Priority'].unique()
