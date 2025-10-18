@@ -10,33 +10,7 @@ import pandas
 from simplekml import Kml, Color
 import matplotlib
 
-def checkPolygon():
-
-    # Geocode the address to get its latitude and longitude
-    # (Replace this with your actual geocoding step using an API)
-    address_lat, address_lon = 37.3861, -122.0839  # Example coordinates for Mountain View
-
-    # Define the administrative zone as a polygon (replace with actual coordinates)
-    # Example: a simplified polygon for Mountain View, CA
-    mountain_view_polygon = Polygon([
-        (-122.10, 37.40),
-        (-122.05, 37.40),
-        (-122.05, 37.35),
-        (-122.10, 37.35),
-        (-122.10, 37.40)
-    ])
-    print(mountain_view_polygon)
-
-    # Create a Point object from the address coordinates
-    address_point = Point(address_lon, address_lat)
-
-    # Check if the point is within the polygon
-    if mountain_view_polygon.contains(address_point):
-        print("Address is within the administrative zone (Mountain View, CA)")
-    else:
-        print("Address is outside the administrative zone")
-
-def sortFeatures(features):
+def sort_features(features):
     house = []
     senate = []
     for feature in features:
@@ -47,7 +21,7 @@ def sortFeatures(features):
                 senate.append(feature)
     return {'features': house}, {'features': senate}
 
-def checkDistrict(point, districtGeoJSON, expectedDistrictPropName):
+def check_district(point, districtGeoJSON, expectedDistrictPropName):
     if 'features' in districtGeoJSON:
         for district in districtGeoJSON['features']:
             if expectedDistrictPropName in district['properties']:
@@ -63,7 +37,7 @@ def checkDistrict(point, districtGeoJSON, expectedDistrictPropName):
         #raise error
         print("Error: 'features' not found")
 
-def getDistrictsByTown(townPoly, districtGeoJSON, expectedDistrictPropName):
+def get_districts_by_town(townPoly, districtGeoJSON, expectedDistrictPropName):
     districts = []
     if 'features' in districtGeoJSON:
         for district in districtGeoJSON['features']:
@@ -77,18 +51,18 @@ def getDistrictsByTown(townPoly, districtGeoJSON, expectedDistrictPropName):
                 print("error: expectedDistrictPropName not found")
     return districts
 
-def getTownPoly(towns, name):
+def get_town_poly(towns, name):
     if name:
         for town in towns:
             if town['properties']['NAME'] == name.upper():
                 return from_geojson(json.dumps(town['geometry']))
 
-def getGAName(district, chamber, peopledf):
+def get_member_name(district, chamber, peopledf):
     results = peopledf.loc[(peopledf['district'] == int(district)) & (peopledf['chamber'] == chamber), ['name', 'party']].iloc[-1]
     return results['name'], results['party']
 
-def getGAByPeopleId(peopleId, peopledf):
-    #not used - ideally should be used for refactor to eliminate getGAName
+def get_member_by_id(peopleId, peopledf):
+    #not used - ideally should be used for refactor to eliminate get_member_name
     results = peopledf.loc[(peopledf['people_id'] == int(peopleId))].iloc[-1]
     if results:
         person = results.to_dict()
@@ -96,24 +70,18 @@ def getGAByPeopleId(peopleId, peopledf):
         person = {}
     return person
 
-def getVoteTally(electeds, peopleVotesDf, voteTypes):
-    #print(peopledf, votesdf)
-    #peopleVotes = peopledf.join(votesdf, on='people_id', rsuffix='_right')
+def get_vote_tally(electeds, peopleVotesDf, voteTypes):
     results = peopleVotesDf.loc[(peopleVotesDf['vote_text'].isin(voteTypes)) & (peopleVotesDf['district'].isin(electeds))]
-    #print(results)
     return len(results)
 
-def getVote(districtNum, peopleVotesDf, chamber='Senate'):
-    #print(peopledf, votesdf)
-    #peopleVotes = peopledf.join(votesdf, on='people_id', rsuffix='_right')
+def get_vote(districtNum, peopleVotesDf, chamber='Senate'):
     if not districtNum is None:
         results = peopleVotesDf.loc[(peopleVotesDf['district'] == int(districtNum)), ['vote_text']].iloc[-1] #(peopleVotesDf['chamber'] == chamber)
-        #print(results)
         return results['vote_text']
     else:
         return ""
 
-def getData(reportType='flat'):
+def get_data(reportType='flat'):
 
     stations = requests.get('https://services3.arcgis.com/6LvtIYUSMXW8Tb6o/ArcGIS/rest/services/metra_stations_2018/FeatureServer/0/query?where=1%3D1&objectIds=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&resultType=none&distance=0.0&units=esriSRUnit_Meter&relationParam=&returnGeodetic=false&outFields=*&returnGeometry=true&featureEncoding=esriDefault&multipatchOption=xyFootprint&maxAllowableOffset=&geometryPrecision=&outSR=&defaultSR=&datumTransformation=&applyVCSProjection=false&returnIdsOnly=false&returnUniqueIdsOnly=false&returnCountOnly=false&returnExtentOnly=false&returnQueryGeometry=false&returnDistinctValues=false&cacheHint=false&collation=&orderByFields=&groupByFieldsForStatistics=&outStatistics=&having=&resultOffset=&resultRecordCount=&returnZ=false&returnM=false&returnTrueCurves=false&returnExceededLimitFeatures=true&quantizationParameters=&sqlFormat=none&f=pgeojson&token=')
     #house = requests.get('https://services3.arcgis.com/6LvtIYUSMXW8Tb6o/ArcGIS/rest/services/Illinois_House_Districts/FeatureServer/0/query?where=1%3D1&objectIds=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&resultType=none&distance=0.0&units=esriSRUnit_Meter&relationParam=&returnGeodetic=false&outFields=*&returnGeometry=true&returnCentroid=false&returnEnvelope=false&featureEncoding=esriDefault&multipatchOption=xyFootprint&maxAllowableOffset=&geometryPrecision=&outSR=&defaultSR=&datumTransformation=&applyVCSProjection=false&returnIdsOnly=false&returnUniqueIdsOnly=false&returnCountOnly=false&returnExtentOnly=false&returnQueryGeometry=false&returnDistinctValues=false&cacheHint=false&collation=&orderByFields=&groupByFieldsForStatistics=&outStatistics=&having=&resultOffset=&resultRecordCount=&returnZ=false&returnM=false&returnTrueCurves=false&returnExceededLimitFeatures=true&quantizationParameters=&sqlFormat=none&f=pgeojson&token=')
@@ -127,29 +95,29 @@ def getData(reportType='flat'):
         towns = json.load(idotTowns)['features']
 
     with open('output_0.geojson', 'r') as AHILmap:
-        house, senate = sortFeatures(json.load(AHILmap)['features'])
+        house, senate = sort_features(json.load(AHILmap)['features'])
 
     data = []
     if reportType == 'flat':
         for feature in stations.json()['features']:
             test_point = Point(feature['geometry']['coordinates'])
-            houseNum = checkDistrict(test_point, house, 'NAME') #District_N
-            senateNum = checkDistrict(test_point, senate, 'NAME')   #Dist_Num
+            houseNum = check_district(test_point, house, 'NAME') #District_N
+            senateNum = check_district(test_point, senate, 'NAME')   #Dist_Num
             adjHouse = []
             adjSenate = []
             if feature['properties']['MUNI']:
                 if "," in feature['properties']['MUNI']:
                     for muni in feature['properties']['MUNI'].split(','):
                         if "Chicago" not in muni:
-                            townPoly = getTownPoly(towns, muni.strip())
-                            adjHouse = [*adjHouse, *getDistrictsByTown(townPoly, house, 'NAME')]
-                            adjSenate = [*adjSenate, *getDistrictsByTown(townPoly, senate, 'NAME')]
-                            # adjHouse.append(getDistrictsByTown(townPoly, house, 'NAME'))
-                            # adjSenate.append(getDistrictsByTown(townPoly, senate, 'NAME'))
+                            townPoly = get_town_poly(towns, muni.strip())
+                            adjHouse = [*adjHouse, *get_districts_by_town(townPoly, house, 'NAME')]
+                            adjSenate = [*adjSenate, *get_districts_by_town(townPoly, senate, 'NAME')]
+                            # adjHouse.append(get_districts_by_town(townPoly, house, 'NAME'))
+                            # adjSenate.append(get_districts_by_town(townPoly, senate, 'NAME'))
                 elif 'Chicago' not in feature['properties']['MUNI']:
-                    townPoly = getTownPoly(towns, feature['properties']['MUNI'])
-                    adjHouse = getDistrictsByTown(townPoly, house, 'NAME')
-                    adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
+                    townPoly = get_town_poly(towns, feature['properties']['MUNI'])
+                    adjHouse = get_districts_by_town(townPoly, house, 'NAME')
+                    adjSenate = get_districts_by_town(townPoly, senate, 'NAME')
                 if houseNum in adjHouse: adjHouse.remove(houseNum)
                 if senateNum in adjSenate: adjSenate.remove(senateNum)
             data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Municipality": feature['properties']['MUNI'], "House": houseNum, "Senate": senateNum, "Adjacent House Districts": adjHouse, "Adjacent Senate Districts": adjSenate})
@@ -161,34 +129,34 @@ def getData(reportType='flat'):
     elif reportType == 'expanded':
         for feature in stations.json()['features']:
             test_point = Point(feature['geometry']['coordinates'])
-            houseNum = checkDistrict(test_point, house, 'NAME') #District_N
-            senateNum = checkDistrict(test_point, senate, 'NAME')   #Dist_Num
+            houseNum = check_district(test_point, house, 'NAME') #District_N
+            senateNum = check_district(test_point, senate, 'NAME')   #Dist_Num
             adjHouse = []
             adjSenate = []
             if feature['properties']['MUNI']:
                 if "," in feature['properties']['MUNI']:
                     for muni in feature['properties']['MUNI'].split(','):
                         if "Chicago" not in muni:
-                            townPoly = getTownPoly(towns, muni.strip())
-                            adjHouse = [*adjHouse, *getDistrictsByTown(townPoly, house, 'NAME')]
-                            adjSenate = [*adjSenate, *getDistrictsByTown(townPoly, senate, 'NAME')]
+                            townPoly = get_town_poly(towns, muni.strip())
+                            adjHouse = [*adjHouse, *get_districts_by_town(townPoly, house, 'NAME')]
+                            adjSenate = [*adjSenate, *get_districts_by_town(townPoly, senate, 'NAME')]
                 elif 'Chicago' not in feature['properties']['MUNI']:
-                    townPoly = getTownPoly(towns, feature['properties']['MUNI'])
-                    adjHouse = getDistrictsByTown(townPoly, house, 'NAME')
-                    adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
+                    townPoly = get_town_poly(towns, feature['properties']['MUNI'])
+                    adjHouse = get_districts_by_town(townPoly, house, 'NAME')
+                    adjSenate = get_districts_by_town(townPoly, senate, 'NAME')
             for adjNum in adjHouse:
                 if adjNum == houseNum:
                     representsStation = True
                 else:
                     representsStation = False
-                name, party = getGAName(adjNum, 'House', peopledf)
+                name, party = get_member_name(adjNum, 'House', peopledf)
                 data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Municipality": feature['properties']['MUNI'], 'Chamber': 'House', 'District': adjNum, 'Member': name, 'Party': party, 'RepresentsStation': representsStation})
             for adjNum in adjSenate:
                 if adjNum == senateNum:
                     representsStation = True
                 else:
                     representsStation = False
-                name, party = getGAName(adjNum, 'Senate', peopledf)
+                name, party = get_member_name(adjNum, 'Senate', peopledf)
                 data.append({"Line": feature['properties']['LINE'], "Station": feature['properties']['STANAME'], "Municipality": feature['properties']['MUNI'], 'Chamber': 'Senate', 'District': adjNum, 'Member': name, 'Party': party, 'RepresentsStation': representsStation})
         df = pandas.json_normalize(data)
     elif reportType == 'posteringRoute':
@@ -199,8 +167,8 @@ def getData(reportType='flat'):
         tallyVoteType = ['Nay','NV']
         for feature in stations.json()['features']:
             test_point = Point(feature['geometry']['coordinates'])
-            houseNum = checkDistrict(test_point, house, 'NAME') #District_N
-            senateNum = checkDistrict(test_point, senate, 'NAME')   #Dist_Num
+            houseNum = check_district(test_point, house, 'NAME') #District_N
+            senateNum = check_district(test_point, senate, 'NAME')   #Dist_Num
             adjHouse = []
             adjSenate = []
             totalAdjacentSenate = 0
@@ -212,23 +180,23 @@ def getData(reportType='flat'):
                 if "," in feature['properties']['MUNI']:
                     for muni in feature['properties']['MUNI'].split(','):
                         if "Chicago" not in muni:
-                            townPoly = getTownPoly(towns, muni.strip())
-                            adjHouse = [*adjHouse, *getDistrictsByTown(townPoly, house, 'NAME')]
-                            adjSenate = [*adjSenate, *getDistrictsByTown(townPoly, senate, 'NAME')]
-                            # adjHouse.append(getDistrictsByTown(townPoly, house, 'NAME'))
-                            # adjSenate.append(getDistrictsByTown(townPoly, senate, 'NAME'))
+                            townPoly = get_town_poly(towns, muni.strip())
+                            adjHouse = [*adjHouse, *get_districts_by_town(townPoly, house, 'NAME')]
+                            adjSenate = [*adjSenate, *get_districts_by_town(townPoly, senate, 'NAME')]
+                            # adjHouse.append(get_districts_by_town(townPoly, house, 'NAME'))
+                            # adjSenate.append(get_districts_by_town(townPoly, senate, 'NAME'))
                 elif 'Chicago' not in feature['properties']['MUNI']:
-                    townPoly = getTownPoly(towns, feature['properties']['MUNI'])
-                    adjHouse = getDistrictsByTown(townPoly, house, 'NAME')
-                    adjSenate = getDistrictsByTown(townPoly, senate, 'NAME')
+                    townPoly = get_town_poly(towns, feature['properties']['MUNI'])
+                    adjHouse = get_districts_by_town(townPoly, house, 'NAME')
+                    adjSenate = get_districts_by_town(townPoly, senate, 'NAME')
                 if not houseNum in adjHouse and houseNum != 0: adjHouse.append(houseNum)
                 if not senateNum in adjSenate and senateNum != 0: adjSenate.append(senateNum)
                 adjHouse = list(set(adjHouse))
                 adjSenate = list(set(adjSenate))
                 totalAdjacentHouse = len(adjHouse)
                 totalAdjacentSenate =  len(adjSenate)
-                senatorVote = getVote(senateNum, peopleVotesDf)
-                nonYesSenateVoteTally = getVoteTally([int(item) for item in adjSenate if not item is None], peopleVotesDf, tallyVoteType)
+                senatorVote = get_vote(senateNum, peopleVotesDf)
+                nonYesSenateVoteTally = get_vote_tally([int(item) for item in adjSenate if not item is None], peopleVotesDf, tallyVoteType)
                 adjHouse.remove(houseNum)
                 adjSenate.remove(senateNum)
                 priority = ((nonYesSenateVoteTally / totalAdjacentSenate) * totalAdjacentHouse) + nonYesSenateVoteTally
@@ -246,13 +214,13 @@ def getData(reportType='flat'):
 
     df.to_csv(f'{reportType}.csv', index=False)
 
-def getHeatmapColor(value, min, max, colormap_name='viridis', for_kml=True):
+def get_heatmap_color(value, min, max, colormap_name='viridis', for_kml=True):
     if not (min <= value <= max):
         raise ValueError("Value must be within the specified range [min_val, max_val]")
 
     # Normalize the value to the range [0, 1]
     norm_value = (value - min) / (max - min)
-    #print(norm_value)
+
     # Get the colormap
     cmap = matplotlib.colormaps[colormap_name]
 
@@ -261,12 +229,11 @@ def getHeatmapColor(value, min, max, colormap_name='viridis', for_kml=True):
 
     #return rgba
     if for_kml:
-        #return '#{:02x}{:02x}{:02x}{:02x}'.format(rgba[3], rgba[2], rgba[1], rgba[0])
         return f'{int(rgba[3] * 255):02x}{int(rgba[2] * 255):02x}{int(rgba[1] * 255):02x}{int(rgba[0] * 255):02x}'
     else:
         return matplotlib.colors.to_hex(rgba, keep_alpha=True)
 
-def createKML(filePath, outputName):
+def create_kml(filePath, outputName):
 
     df = pandas.read_csv(filePath)
     df = df.sort_values(by='Priority', ascending=False)
@@ -289,7 +256,7 @@ def createKML(filePath, outputName):
     for station in stations:
         placemark = target_level.newpoint(name=station["Station"], description="", coords=[(station['X-Coord'], station['Y-Coord'])])
         #print(station['Priority'], minPriority, maxPriority)
-        placemark.iconstyle.color = getHeatmapColor(station['Priority'], minPriority, maxPriority, 'coolwarm')
+        placemark.iconstyle.color = get_heatmap_color(station['Priority'], minPriority, maxPriority, 'coolwarm')
         placemark.iconstyle.icon.href = 'https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png'
         for key in station.keys():
             if not key in ['Station', 'X-Coord', 'Y-Coord']:
@@ -321,8 +288,8 @@ def main(kmlPath):
 if __name__ == "__main__":
     # main(sys.argv[1])
     if len(sys.argv) == 2:
-        getData(sys.argv[1])
+        get_data(sys.argv[1])
     elif sys.argv[1] == "map":
-        createKML(sys.argv[2], sys.argv[3])
+        create_kml(sys.argv[2], sys.argv[3])
     else:
-        getData()
+        get_data()
