@@ -11,6 +11,7 @@ from simplekml import Kml, Color
 import matplotlib
 import argparse
 
+
 def sort_features(features):
     house = []
     senate = []
@@ -75,11 +76,16 @@ def get_vote(districtNum, peopleVotesDf, chamber='Senate'):
 
 def run_report(town_boundaries_path, district_boundaries_path, report_type='flat'):
     print(f"Generating {report_type} report from {town_boundaries_path}, {district_boundaries_path}...")
+
+    #load API key
+    with open("legiscan.txt", "r") as f:
+        LEGISCAN_API_KEY = f.read()
+
     #get metra stations
     stations = requests.get('https://services3.arcgis.com/6LvtIYUSMXW8Tb6o/ArcGIS/rest/services/metra_stations_2018/FeatureServer/0/query?where=1%3D1&objectIds=&geometry=&geometryType=esriGeometryEnvelope&inSR=&spatialRel=esriSpatialRelIntersects&resultType=none&distance=0.0&units=esriSRUnit_Meter&relationParam=&returnGeodetic=false&outFields=*&returnGeometry=true&featureEncoding=esriDefault&multipatchOption=xyFootprint&maxAllowableOffset=&geometryPrecision=&outSR=&defaultSR=&datumTransformation=&applyVCSProjection=false&returnIdsOnly=false&returnUniqueIdsOnly=false&returnCountOnly=false&returnExtentOnly=false&returnQueryGeometry=false&returnDistinctValues=false&cacheHint=false&collation=&orderByFields=&groupByFieldsForStatistics=&outStatistics=&having=&resultOffset=&resultRecordCount=&returnZ=false&returnM=false&returnTrueCurves=false&returnExceededLimitFeatures=true&quantizationParameters=&sqlFormat=none&f=pgeojson&token=')
     
     #get IL GA members
-    people = requests.get('https://api.legiscan.com/?key=c22aae17ed2f079c350eec94b2488c0a&op=getSessionPeople&id=2176').json()['sessionpeople']['people']
+    people = requests.get(f'https://api.legiscan.com/?key={LEGISCAN_API_KEY}&op=getSessionPeople&id=2176').json()['sessionpeople']['people']
     peopledf = pandas.json_normalize(people)
     peopledf['chamber'] = peopledf['district'].apply(lambda x: 'Senate' if 'SD-' in x else 'House')
     peopledf['district'] = peopledf['district'].apply(lambda x: int(x.replace('SD-', '')) if 'SD-' in x else int(x.replace('HD-', '')))
@@ -95,7 +101,7 @@ def run_report(town_boundaries_path, district_boundaries_path, report_type='flat
         house, senate = sort_features(json.load(AHILmap)['features'])
 
     #get transit bill votes
-    votes = requests.get("https://api.legiscan.com/?key=c22aae17ed2f079c350eec94b2488c0a&op=getRollCall&id=1582793").json()['roll_call']['votes']
+    votes = requests.get(f"https://api.legiscan.com/?key={LEGISCAN_API_KEY}&op=getRollCall&id=1582793").json()['roll_call']['votes']
     votesdf = pandas.json_normalize(votes)
     peopleVotesDf = pandas.merge(peopledf, votesdf,how='left', on='people_id')
     peopleVotesDf = peopleVotesDf.loc[(peopleVotesDf['chamber'] == 'Senate')]
