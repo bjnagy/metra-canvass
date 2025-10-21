@@ -3,7 +3,7 @@ Generates a report of all Metra stations in the Metra system, which members of t
 **How to use**:
 - Clone repo to your local computer
 - Install dependencies using requirements.txt or pyproject.toml
-- Add LegiScan API key to "legiscan."
+- Add LegiScan API key to "legiscan.txt"
     - Login into LegiScan account (or register if you don't have an account)
     - Navigate to https://legiscan.com/legiscan and copy your API key.
     - Create a file in the project root folder called "legiscan.txt"
